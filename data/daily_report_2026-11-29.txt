@@ -1,0 +1,163 @@
+【台湾手游榜单监控日报 V2.7】
+日期：2026-11-29
+
+========== 今日业务摘要 ==========
+重点风险/机会：发现 1 条 P1 级异动，建议关注是否由活动或投放导致。
+预注册：今日暂无新发现的预注册游戏。
+重点产品：天堂W：iOS畅销榜第86（↓6，近3日连续下滑；近7日新低）；楓之谷M：iOS畅销榜第53（↓3）；寒霜啟示錄：Google畅销榜第8（↑1，近7日新高）；Last War: Survival：Google畅销榜第15（↓1，近3日连续下滑；近7日新低）
+优先查看：
+P1｜🔥 大幅上涨｜台湾｜iOS畅销榜｜Pokémon GO：12（↑17）
+
+========== 重点产品监控 ==========
+
+【天堂W】
+台湾｜iOS｜iOS畅销榜：86（↓6；近3日连续下滑；近7日新低）
+
+【楓之谷M】
+台湾｜iOS｜iOS畅销榜：53（↓3）
+
+【寒霜啟示錄】
+台湾｜Google｜Google免费榜：85（↓5）
+台湾｜Google｜Google畅销榜：8（↑1；近7日新高）
+台湾｜iOS｜iOS免费榜：47（↑4；近3日连续上升；近7日新高）
+台湾｜iOS｜iOS畅销榜：3（↓1；近3日连续下滑；近7日新低）
+
+【Last War: Survival】
+台湾｜Google｜Google畅销榜：15（↓1；近3日连续下滑；近7日新低）
+台湾｜iOS｜iOS畅销榜：37（→；近7日新低）
+
+========== 新游预注册监控 ==========
+今日暂无新发现的预注册游戏；当前仍在监控 1 款。
+当前未识别到角色扮演相关预注册游戏。
+
+
+========== 榜单异动预警 ==========
+
+【P1｜重点关注异动】
+🔥 大幅上涨｜台湾｜iOS畅销榜｜Pokémon GO：12（↑17）
+
+【P2｜普通榜单异动】
+🔥 大幅上涨｜台湾｜iOS畅销榜｜變身傳奇：43（↑54）
+⚠️ 大幅下跌｜台湾｜iOS免费榜｜レジェンズオンファイア：80（↓48）
+⚠️ 大幅下跌｜台湾｜iOS免费榜｜MONSTER HUNTER RISE NETFLIX：70（↓44）
+🔥 大幅上涨｜台湾｜Google免费榜｜Cozy Repair：22（↑35）
+🔥 大幅上涨｜台湾｜Google免费榜｜Stick Hero: Tower Defense：49（↑34）
+🔥 大幅上涨｜台湾｜iOS免费榜｜音樂遊戲 9: 音遊, 節奏大師, 聲音遊戲, kpop鋼琴：54（↑34）
+⚠️ 大幅下跌｜台湾｜iOS免费榜｜DIGIMON ALYSION：68（↓34）
+⚠️ 大幅下跌｜台湾｜iOS畅销榜｜hololive Dreams：72（↓31）
+🔥 大幅上涨｜台湾｜Google免费榜｜Woodoku Blast：71（↑27）
+⚠️ 大幅下跌｜台湾｜Google免费榜｜DIGIMON ALYSION：76（↓27）
+⚠️ 大幅下跌｜台湾｜iOS免费榜｜StepHaven：計步器小鎮・療癒走路遊戲：38（↓26）
+🔥 大幅上涨｜台湾｜iOS免费榜｜瘋狂世界Crazy-World：57（↑26）
+🔥 大幅上涨｜台湾｜Google免费榜｜CubeAway - 3DPuzzle：29（↑25）
+🔥 大幅上涨｜台湾｜iOS免费榜｜星辰騎士：像素二次元RPG：34（↑25）
+🔥 大幅上涨｜台湾｜iOS畅销榜｜崩壞：星穹鐵道：56（↑25）
+⚠️ 大幅下跌｜台湾｜Google免费榜｜Just a Rock：80（↓25）
+⚠️ 大幅下跌｜台湾｜Google免费榜｜Amochiroom Puzzle: Room Sort：57（↓24）
+⚠️ 大幅下跌｜台湾｜Google免费榜｜Clicker DIY: ASMR Charm Master：81（↓22）
+🔥 大幅上涨｜台湾｜iOS畅销榜｜嘎嘎特攻：64（↑21）
+⚠️ 大幅下跌｜台湾｜Google免费榜｜Line Tangle: Untangle Puzzle：64（↓21）
+🔥 大幅上涨｜台湾｜Google免费榜｜Heli Monsters - Giant Hunter：65（↑21）
+⚠️ 大幅下跌｜台湾｜iOS畅销榜｜伊莫：66（↓21）
+🔥 大幅上涨｜台湾｜Google免费榜｜Tricky Brain: Annoying Puzzle：74（↑20）
+🔥 大幅上涨｜台湾｜iOS畅销榜｜夢幻家園 (Homescapes)：54（↑19）
+🔥 大幅上涨｜台湾｜Google免费榜｜Among Us：75（↑19）
+⚠️ 大幅下跌｜台湾｜iOS免费榜｜Number Match - 數字遊戲：83（↓19）
+🔥 大幅上涨｜台湾｜Google免费榜｜Keyboard Escape: +1 Speed ASMR：56（↑18）
+⚠️ 大幅下跌｜台湾｜iOS畅销榜｜救世者之樹：新世界：76（↓18）
+🔥 大幅上涨｜台湾｜Google免费榜｜Rhythm Tiles: Pop Songs：77（↑18）
+另有 45 条异动未展示。
+
+========== 台湾 ==========
+
+【iOS免费榜 TOP20】
+1. Fresh Today: Cozy Supermarket →
+2. 天外星原：魔女覺醒 →
+3. 瘋狂水世界 ↑3
+4. Tidy House - 尋物收納整理清潔遊戲 ↑6
+5. Jelly Busters: 方塊大作戰 →
+6. BRAVE FRONTIER LEGION ↓3
+7. 藍色星原：旅謠 ↓3
+8. 最強領主 →
+9. 遺棄之地TD →
+10. Roblox ↑1
+11. 魔物獵人：旅人 ↑10
+12. 無職轉生 ～到了異世界就拿出真本事～ 迴響編年史 ↓5
+13. 塔塔冒險隊 →
+14. 兵器王者：鍛造放置RPG ↑5
+15. 來種水果吧！-甄嬛傳聯動 ↑1
+16. 凹嗚殺:狼人在身邊 ↓1
+17. 裝備仔: OVERGEARED ↑1
+18. Bus Traffic Fever! ↓4
+19. 砍價大偵探：放大鏡找茬腦筋急轉彎 ↑1
+20. Tidy Room! ↑8
+
+【iOS畅销榜 TOP20】
+1. 魔物獵人：旅人 →
+2. 星城－推金城堡．推幣滿載而歸 ↑1
+3. 寒霜啟示錄 ↓1
+4. 瘋狂水世界 ↑3
+5. Pikmin Bloom ↑4
+6. 塔塔冒險隊 ↑6
+7. Garena 傳說對決：十週年裂隙穿梭版本 ↓3
+8. Kingshot ↓2
+9. Coin Master ↓4
+10. 楓之谷：放置冒險記 ↓2
+11. 緋聞港口：合併&故事 →
+12. Pokémon GO ↑17
+13. 麻將明星3缺1 ↑2
+14. 包你發－王識賢、安心亞推薦休閒娛樂城－阿波羅2新機台上線 ↑4
+15. 信長之野望 真戰 ↑2
+16. 糖果傳奇 ↑3
+17. 天外星原：魔女覺醒 ↓1
+18. Roblox ↑10
+19. 天堂M ↓6
+20. 豪神娛樂城 ↑2
+
+【Google免费榜 TOP20】
+1. Block Blast Lite →
+2. Gangster Miami RP: Grand City →
+3. Roblox →
+4. Jelly Busters: Puzzle Game ↑1
+5. Meowdoku: Brain Puzzle Games ↓1
+6. Block Blast! →
+7. Block Craft 3D：Building Game →
+8. Paper.io 2 ↑1
+9. Rotate Rings ↓1
+10. Bus Fever Party! →
+11. Sort Streak: Color Puzzle →
+12. Gossip Harbor: Merge & Story →
+13. Vita Mahjong ↑1
+14. Sled Surfers ↑4
+15. Word Tiles - Relaxing Puzzle ↓2
+16. Chess - Play and Learn Online ↓1
+17. Magic Tiles 3™ - Piano Game ↓1
+18. Color Block: Combo Blast ↑1
+19. Royal Smash! - Physics Puzzle ↑1
+20. Mahjong Blast ↓3
+
+【Google畅销榜 TOP20】
+1. MONOPOLY GO! →
+2. Roblox →
+3. Coin Master →
+4. Candy Crush Saga →
+5. Gossip Harbor: Merge & Story →
+6. Royal Match →
+7. Kingshot →
+8. Whiteout Survival ↑1
+9. Township ↓1
+10. Royal Kingdom →
+11. Total Battle: War Strategy ↑1
+12. Pokémon GO ↓1
+13. RAID: Shadow Legends →
+14. Disney Solitaire ↑1
+15. Last War:Survival Game ↓1
+16. Toon Blast →
+17. Last Z: Survival Shooter →
+18. Evony: The King's Return ↑3
+19. Last Asylum: Plague →
+20. Gardenscapes ↓2
+
+
+========== 重点产品趋势图 ==========
+暂无足够历史数据生成趋势图。
