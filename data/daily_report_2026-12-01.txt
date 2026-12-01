@@ -1,0 +1,169 @@
+【台湾手游榜单监控日报 V2.7】
+日期：2026-12-01
+
+========== 今日业务摘要 ==========
+重点风险/机会：发现 4 条 P0 级重点异动，需要优先关注。
+预注册：今日暂无新发现的预注册游戏。
+重点产品：天堂W：iOS畅销榜第70（↑16）；楓之谷M：iOS畅销榜第37（↑23，近7日新高）；寒霜啟示錄：Google畅销榜第8（→，近7日新高）；Last War: Survival：Google畅销榜第15（→，近7日新低）
+优先查看：
+P0｜🔥 大幅上涨｜台湾｜iOS畅销榜｜楓之谷M - 奇幻冒險MMORPG：37（↑23）
+P0｜⚠️ 大幅下跌｜台湾｜iOS畅销榜｜最後的戰爭 - Last War：33（↓18）
+P0｜🔥 大幅上涨｜台湾｜iOS畅销榜｜天堂W：70（↑16）
+P0｜🔥 大幅上涨｜台湾｜Google免费榜｜Whiteout Survival：37（↑15）
+P1｜🔥 大幅上涨｜台湾｜iOS畅销榜｜《LINE Rangers》×動畫「我的英雄學院」合作活動：13（↑63）
+
+========== 重点产品监控 ==========
+
+【天堂W】
+台湾｜iOS｜iOS畅销榜：70（↑16）
+
+【楓之谷M】
+台湾｜iOS｜iOS畅销榜：37（↑23；近7日新高）
+
+【寒霜啟示錄】
+台湾｜Google｜Google免费榜：37（↑15；近3日连续上升；近7日新高）
+台湾｜Google｜Google畅销榜：8（→；近7日新高）
+台湾｜iOS｜iOS免费榜：59（↓9；近3日连续下滑）
+台湾｜iOS｜iOS畅销榜：5（↓4；近7日新低）
+
+【Last War: Survival】
+台湾｜Google｜Google畅销榜：15（→；近7日新低）
+台湾｜iOS｜iOS畅销榜：33（↓18）
+
+========== 新游预注册监控 ==========
+今日暂无新发现的预注册游戏；当前仍在监控 1 款。
+当前未识别到角色扮演相关预注册游戏。
+
+
+========== 榜单异动预警 ==========
+
+【P0｜重点产品大幅波动】
+🔥 大幅上涨｜台湾｜iOS畅销榜｜楓之谷M - 奇幻冒險MMORPG：37（↑23）
+⚠️ 大幅下跌｜台湾｜iOS畅销榜｜最後的戰爭 - Last War：33（↓18）
+🔥 大幅上涨｜台湾｜iOS畅销榜｜天堂W：70（↑16）
+🔥 大幅上涨｜台湾｜Google免费榜｜Whiteout Survival：37（↑15）
+
+【P1｜重点关注异动】
+🔥 大幅上涨｜台湾｜iOS畅销榜｜《LINE Rangers》×動畫「我的英雄學院」合作活動：13（↑63）
+🔥 大幅上涨｜台湾｜iOS畅销榜｜PUBG MOBILE：絕地求生M：3（↑31）
+🔥 大幅上涨｜台湾｜iOS免费榜｜我的貓 MyCat：8（↑23）
+
+【P2｜普通榜单异动】
+🆕 新进榜TOP50｜台湾｜iOS免费榜｜1. 星布谷地
+⚠️ 大幅下跌｜台湾｜iOS免费榜｜MONSTER HUNTER RISE NETFLIX：81（↓48）
+🔥 大幅上涨｜台湾｜iOS畅销榜｜部落衝突 (Clash of Clans)：49（↑45）
+🔥 大幅上涨｜台湾｜iOS免费榜｜《LINE Rangers》×動畫「我的英雄學院」合作活動：51（↑42）
+🆕 新进榜TOP50｜台湾｜iOS免费榜｜11. 密室逃脫 : Rime
+⚠️ 大幅下跌｜台湾｜iOS免费榜｜StepHaven：計步器小鎮・療癒走路遊戲：76（↓40）
+🔥 大幅上涨｜台湾｜iOS免费榜｜Wool Connect: 毛線拼圖大師遊戲：41（↑39）
+🔥 大幅上涨｜台湾｜Google免费榜｜EA SPORTS FC Soccer Mobile 27：60（↑39）
+🔥 大幅上涨｜台湾｜iOS畅销榜｜九萬畝：63（↑37）
+⚠️ 大幅下跌｜台湾｜iOS免费榜｜音樂遊戲 9: 音遊, 節奏大師, 聲音遊戲, kpop鋼琴：95（↓37）
+⚠️ 大幅下跌｜台湾｜iOS畅销榜｜信長之野望 真戰：61（↓36）
+⚠️ 大幅下跌｜台湾｜iOS免费榜｜LuLu's 夜市小吃攤：100（↓36）
+🔥 大幅上涨｜台湾｜Google免费榜｜Ball Sort Puzzle - Color Game：61（↑35）
+⚠️ 大幅下跌｜台湾｜iOS畅销榜｜Last Z:Survival Shooter（倖存者逃亡）：83（↓34）
+🔥 大幅上涨｜台湾｜iOS畅销榜｜神魔之塔：57（↑30）
+⚠️ 大幅下跌｜台湾｜iOS畅销榜｜時光大爆炸：94（↓29）
+🔥 大幅上涨｜台湾｜iOS免费榜｜解憂夢幻島：56（↑25）
+⚠️ 大幅下跌｜台湾｜iOS免费榜｜影劍風雲傳:萬界無限輪迴穿越：73（↓25）
+⚠️ 大幅下跌｜台湾｜iOS免费榜｜好萊塢合成：星夢逆襲：78（↓25）
+🔥 大幅上涨｜台湾｜Google免费榜｜Coin Bounce：75（↑24）
+🔥 大幅上涨｜台湾｜iOS畅销榜｜杖劍傳說：坎斯汀之約：25（↑23）
+🔥 大幅上涨｜台湾｜iOS免费榜｜Tricky Puzzle 2: 腦力測驗：34（↑22）
+⚠️ 大幅下跌｜台湾｜iOS畅销榜｜三國志・戰略版：54（↓22）
+另有 74 条异动未展示。
+
+========== 台湾 ==========
+
+【iOS免费榜 TOP20】
+1. 星布谷地 新入榜
+2. 三國志·戰棋版 ↓1
+3. Fresh Today: Cozy Supermarket ↓1
+4. Tidy House - 尋物收納整理清潔遊戲 ↓1
+5. 天外星原：魔女覺醒 ↓1
+6. 瘋狂水世界 ↓1
+7. 最強領主 ↓1
+8. 我的貓 MyCat ↑23
+9. 砍價大偵探：放大鏡找茬腦筋急轉彎 ↑1
+10. 凹嗚殺:狼人在身邊 ↑6
+11. 密室逃脫 : Rime 新入榜
+12. 塔塔冒險隊 →
+13. 來種水果吧！-甄嬛傳聯動 ↑2
+14. 魔物獵人：旅人 ↓3
+15. 食光旅行 ↑3
+16. 裝備仔: OVERGEARED ↑3
+17. Tidy Room! ↑4
+18. 遺棄之地TD ↓9
+19. 兵器王者：鍛造放置RPG ↓5
+20. Jelly Busters: 方塊大作戰 ↓13
+
+【iOS畅销榜 TOP20】
+1. 星城－推金城堡．推幣滿載而歸 ↑1
+2. Garena 傳說對決：十週年裂隙穿梭版本 ↑3
+3. PUBG MOBILE：絕地求生M ↑31
+4. Pikmin Bloom ↑3
+5. 寒霜啟示錄 ↓4
+6. 魔物獵人：旅人 ↓3
+7. Coin Master ↑3
+8. 瘋狂水世界 ↓4
+9. 包你發－王識賢、安心亞推薦休閒娛樂城－阿波羅2新機台上線 ↑7
+10. 豪神娛樂城 ↑2
+11. 麻將明星3缺1 ↑3
+12. Kingshot ↓6
+13. 《LINE Rangers》×動畫「我的英雄學院」合作活動 ↑63
+14. 瑪奇 Mobile ↑10
+15. 嚦咕麻將-戰神賽特、月兔、雷神之錘、麻將、魚機、老虎機 ↑2
+16. Pokémon GO ↑10
+17. 緋聞港口：合併&故事 ↓6
+18. 楓之谷：放置冒險記 ↓9
+19. 塔塔冒險隊 ↓11
+20. 麻將 神來也麻將－台灣16張、麻雀 ↑9
+
+【Google免费榜 TOP20】
+1. Block Blast Lite →
+2. Roblox →
+3. Gangster Miami RP: Grand City →
+4. Meowdoku: Brain Puzzle Games ↑1
+5. Jelly Busters: Puzzle Game ↓1
+6. Bus Fever Party! ↑2
+7. Paper.io 2 →
+8. Rotate Rings ↑1
+9. Block Blast! ↓3
+10. Cozy Repair ↑1
+11. Block Craft 3D：Building Game ↓1
+12. Gossip Harbor: Merge & Story ↑1
+13. Sled Surfers ↓1
+14. Color by Number：Coloring Games ↑1
+15. Vita Mahjong ↓1
+16. Mahjong Blast ↑6
+17. Color Block: Combo Blast ↑1
+18. Rope Sort! ↑10
+19. Pocket Sort: Coin Merge Puzzle ↓2
+20. Royal Smash! - Physics Puzzle →
+
+【Google畅销榜 TOP20】
+1. MONOPOLY GO! →
+2. Roblox →
+3. Coin Master →
+4. Candy Crush Saga →
+5. Royal Match ↑1
+6. Gossip Harbor: Merge & Story ↓1
+7. Kingshot →
+8. Whiteout Survival →
+9. Township →
+10. Royal Kingdom →
+11. RAID: Shadow Legends ↑1
+12. Pokémon GO ↑1
+13. Total Battle: War Strategy ↓2
+14. Disney Solitaire →
+15. Last War:Survival Game →
+16. Toon Blast →
+17. Dice Dreams™️ ↑3
+18. Evony: The King's Return →
+19. Last Z: Survival Shooter ↓2
+20. Bingo Blitz™️: Adventure Games ↓1
+
+
+========== 重点产品趋势图 ==========
+暂无足够历史数据生成趋势图。
