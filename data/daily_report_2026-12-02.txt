@@ -1,0 +1,167 @@
+【台湾手游榜单监控日报 V2.7】
+日期：2026-12-02
+
+========== 今日业务摘要 ==========
+重点风险/机会：发现 1 条 P0 级重点异动，需要优先关注。
+预注册：今日未抓取到预注册游戏数据。
+重点产品：天堂W：iOS畅销榜第47（↑23，近3日连续上升；近7日新高）；楓之谷M：iOS畅销榜第43（↓6）；寒霜啟示錄：Google畅销榜第8（→，近7日新高）；Last War: Survival：Google畅销榜第15（→，近7日新低）
+优先查看：
+P0｜🔥 大幅上涨｜台湾｜iOS畅销榜｜天堂W：47（↑23）
+P1｜🔥 大幅上涨｜台湾｜iOS畅销榜｜絕區零：2（↑95）
+P1｜🔥 大幅上涨｜台湾｜iOS畅销榜｜天堂M：4（↑17）
+P1｜🔥 大幅上涨｜台湾｜iOS畅销榜｜三國志·戰棋版：19（↑15）
+
+========== 重点产品监控 ==========
+
+【天堂W】
+台湾｜iOS｜iOS畅销榜：47（↑23；近3日连续上升；近7日新高）
+
+【楓之谷M】
+台湾｜iOS｜iOS畅销榜：43（↓6）
+
+【寒霜啟示錄】
+台湾｜Google｜Google免费榜：43（↓6）
+台湾｜Google｜Google畅销榜：8（→；近7日新高）
+台湾｜iOS｜iOS免费榜：59（→）
+台湾｜iOS｜iOS畅销榜：6（↓1；近3日连续下滑；近7日新低）
+
+【Last War: Survival】
+台湾｜Google｜Google畅销榜：15（→；近7日新低）
+台湾｜iOS｜iOS畅销榜：40（↓7；近3日连续下滑；近7日新低）
+
+========== 新游预注册监控 ==========
+今日未抓取到预注册游戏数据。
+
+
+========== 榜单异动预警 ==========
+
+【P0｜重点产品大幅波动】
+🔥 大幅上涨｜台湾｜iOS畅销榜｜天堂W：47（↑23）
+
+【P1｜重点关注异动】
+🔥 大幅上涨｜台湾｜iOS畅销榜｜絕區零：2（↑95）
+🔥 大幅上涨｜台湾｜iOS畅销榜｜天堂M：4（↑17）
+🔥 大幅上涨｜台湾｜iOS畅销榜｜三國志·戰棋版：19（↑15）
+
+【P2｜普通榜单异动】
+🔥 大幅上涨｜台湾｜iOS免费榜｜緋聞港口：合併&故事：39（↑59）
+⚠️ 大幅下跌｜台湾｜iOS免费榜｜密室逃脫 : garden：91（↓56）
+🔥 大幅上涨｜台湾｜iOS免费榜｜新武俠大明星-《牧神記》聯動：32（↑54）
+🔥 大幅上涨｜台湾｜iOS畅销榜｜卡厄思夢境：35（↑52）
+⚠️ 大幅下跌｜台湾｜iOS畅销榜｜貓咪大戰爭：95（↓51）
+🔥 大幅上涨｜台湾｜iOS畅销榜｜無職轉生 ～到了異世界就拿出真本事～ 迴響編年史：44（↑48）
+⚠️ 大幅下跌｜台湾｜iOS免费榜｜Jelly Busters: 方塊大作戰：63（↓43）
+🔥 大幅上涨｜台湾｜iOS免费榜｜Minou - 為黑貓編織：56（↑42）
+⚠️ 大幅下跌｜台湾｜iOS畅销榜｜Coin Master - Board Adventure：100（↓42）
+⚠️ 大幅下跌｜台湾｜iOS免费榜｜密室逃脫 : Rime：51（↓40）
+🔥 大幅上涨｜台湾｜iOS免费榜｜Hole Stars: 謎題挑戰：47（↑38）
+🔥 大幅上涨｜台湾｜iOS畅销榜｜新三國志手機版：61（↑38）
+⚠️ 大幅下跌｜台湾｜iOS免费榜｜Tank Busters: Cannon Battle：88（↓38）
+🔥 大幅上涨｜台湾｜iOS畅销榜｜全明星街球派對：59（↑37）
+🔥 大幅上涨｜台湾｜iOS免费榜｜Woodle Screw™ Pin： 螺帽與螺栓：46（↑36）
+🔥 大幅上涨｜台湾｜iOS畅销榜｜TFT: 聯盟戰棋：62（↑35）
+🔥 大幅上涨｜台湾｜iOS免费榜｜Coin Master - Board Adventure：53（↑34）
+🔥 大幅上涨｜台湾｜Google免费榜｜Fast Cash Farkle：66（↑31）
+⚠️ 大幅下跌｜台湾｜Google免费榜｜Charades Guess Game — Guessly：98（↓31）
+⚠️ 大幅下跌｜台湾｜iOS免费榜｜刃與三國：烽火爭霸：79（↓30）
+⚠️ 大幅下跌｜台湾｜Google畅销榜｜Watcher of Realms - US：96（↓30）
+⚠️ 大幅下跌｜台湾｜Google畅销榜｜Genshin Impact：98（↓30）
+🔥 大幅上涨｜台湾｜iOS免费榜｜槍手貓咪：放置射擊RPG：50（↑29）
+🔥 大幅上涨｜台湾｜iOS畅销榜｜戀與深空：39（↑28）
+⚠️ 大幅下跌｜台湾｜iOS畅销榜｜九萬畝：91（↓28）
+⚠️ 大幅下跌｜台湾｜Google免费榜｜Squishy Trade: Dumpling Master：69（↓27）
+另有 82 条异动未展示。
+
+========== 台湾 ==========
+
+【iOS免费榜 TOP20】
+1. 星布谷地 →
+2. Tidy House - 尋物收納整理清潔遊戲 ↑2
+3. Fresh Today: Cozy Supermarket →
+4. 三國志·戰棋版 ↓2
+5. 來種水果吧！-甄嬛傳聯動 ↑8
+6. 瘋狂水世界 →
+7. 天外星原：魔女覺醒 ↓2
+8. 砍價大偵探：放大鏡找茬腦筋急轉彎 ↑1
+9. Tidy Room! ↑8
+10. 食光旅行 ↑5
+11. 最強領主 ↓4
+12. 我的貓 MyCat ↓4
+13. 半夜別修仙 - 少年歌行聯動 ↑14
+14. 塔塔冒險隊 ↓2
+15. 凹嗚殺:狼人在身邊 ↓5
+16. 裝備仔: OVERGEARED →
+17. 魔物獵人：旅人 ↓3
+18. Bus Fever Party! 巴士塞車 ↑3
+19. Block Out! - Color Sort Puzzle ↑5
+20. Roblox ↑5
+
+【iOS畅销榜 TOP20】
+1. 星城－推金城堡．推幣滿載而歸 →
+2. 絕區零 ↑95
+3. Garena 傳說對決：十週年裂隙穿梭版本 ↓1
+4. 天堂M ↑17
+5. 瘋狂水世界 ↑3
+6. 寒霜啟示錄 ↓1
+7. 包你發－王識賢、安心亞推薦休閒娛樂城－阿波羅2新機台上線 ↑2
+8. PUBG MOBILE：絕地求生M ↓5
+9. 麻將明星3缺1 ↑2
+10. 塔塔冒險隊 ↑9
+11. Pikmin Bloom ↓7
+12. 豪神娛樂城 ↓2
+13. 半夜別修仙 - 少年歌行聯動 ↑11
+14. Kingshot ↓2
+15. 魔物獵人：旅人 ↓9
+16. 嚦咕麻將-戰神賽特、月兔、雷神之錘、麻將、魚機、老虎機 ↓1
+17. 金好運-老虎機、捕魚機、戰神賽特、吉宗、麻將、柏青哥娛樂首選 ↑5
+18. 緋聞港口：合併&故事 ↓1
+19. 三國志·戰棋版 ↑15
+20. 《LINE Rangers》×動畫「我的英雄學院」合作活動 ↓7
+
+【Google免费榜 TOP20】
+1. Block Blast Lite →
+2. Meowdoku: Brain Puzzle Games ↑2
+3. Roblox ↓1
+4. Gangster Miami RP: Grand City ↓1
+5. Bus Fever Party! ↑1
+6. Rotate Rings ↑2
+7. Cozy Repair ↑3
+8. Jelly Busters: Puzzle Game ↓3
+9. Block Blast! →
+10. Paper.io 2 ↓3
+11. Amochiroom Puzzle: Room Sort ↑13
+12. Block Craft 3D：Building Game ↓1
+13. Word Jam - Screw Puzzle ↑10
+14. Gossip Harbor: Merge & Story ↓2
+15. Vita Mahjong →
+16. Sled Surfers ↓3
+17. Color by Number：Coloring Games ↓3
+18. Rope Sort! →
+19. Royal Smash! - Physics Puzzle ↑1
+20. Pocket Sort: Coin Merge Puzzle ↓1
+
+【Google畅销榜 TOP20】
+1. MONOPOLY GO! →
+2. Coin Master ↑1
+3. Roblox ↓1
+4. Candy Crush Saga →
+5. Gossip Harbor: Merge & Story ↑1
+6. Royal Match ↓1
+7. Kingshot →
+8. Whiteout Survival →
+9. Royal Kingdom ↑1
+10. Township ↓1
+11. RAID: Shadow Legends →
+12. Disney Solitaire ↑2
+13. Pokémon GO ↓1
+14. Total Battle: War Strategy ↓1
+15. Last War:Survival Game →
+16. Toon Blast →
+17. Evony: The King's Return ↑1
+18. Last Z: Survival Shooter ↑1
+19. Bingo Blitz™️: Adventure Games ↑1
+20. Dice Dreams™️ ↓3
+
+
+========== 重点产品趋势图 ==========
+暂无足够历史数据生成趋势图。
