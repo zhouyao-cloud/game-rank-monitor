@@ -1,0 +1,168 @@
+【台湾手游榜单监控日报 V2.7】
+日期：2026-12-04
+
+========== 今日业务摘要 ==========
+重点风险/机会：发现 3 条 P0 级重点异动，需要优先关注。
+预注册：今日未抓取到预注册游戏数据。
+重点产品：天堂W：iOS畅销榜第85（↓38）；楓之谷M：iOS畅销榜第32（↑11，近7日新高）；寒霜啟示錄：Google畅销榜第8（→，近7日新高）；Last War: Survival：Google畅销榜第14（↑1，近7日新高）
+优先查看：
+P0｜⚠️ 大幅下跌｜台湾｜iOS畅销榜｜天堂W：85（↓38）
+P0｜⚠️ 大幅下跌｜台湾｜Google免费榜｜Whiteout Survival：75（↓32）
+P0｜🔥 大幅上涨｜台湾｜iOS畅销榜｜楓之谷M - 奇幻冒險MMORPG：32（↑11）
+P1｜🔥 大幅上涨｜台湾｜iOS畅销榜｜棕色塵埃2- 冒汗心跳的RPG：3（↑83）
+P1｜🔥 大幅上涨｜台湾｜iOS畅销榜｜《荒野亂鬥》：4（↑66）
+
+========== 重点产品监控 ==========
+
+【天堂W】
+台湾｜iOS｜iOS畅销榜：85（↓38）
+
+【楓之谷M】
+台湾｜iOS｜iOS畅销榜：32（↑11；近7日新高）
+
+【寒霜啟示錄】
+台湾｜Google｜Google免费榜：75（↓32；近3日连续下滑）
+台湾｜Google｜Google畅销榜：8（→；近7日新高）
+台湾｜iOS｜iOS免费榜：60（↓1；近7日新低）
+台湾｜iOS｜iOS畅销榜：11（↓5；近3日连续下滑；近7日新低）
+
+【Last War: Survival】
+台湾｜Google｜Google畅销榜：14（↑1；近7日新高）
+台湾｜iOS｜iOS畅销榜：47（↓7；近3日连续下滑；近7日新低）
+
+========== 新游预注册监控 ==========
+今日未抓取到预注册游戏数据。
+
+
+========== 榜单异动预警 ==========
+
+【P0｜重点产品大幅波动】
+⚠️ 大幅下跌｜台湾｜iOS畅销榜｜天堂W：85（↓38）
+⚠️ 大幅下跌｜台湾｜Google免费榜｜Whiteout Survival：75（↓32）
+🔥 大幅上涨｜台湾｜iOS畅销榜｜楓之谷M - 奇幻冒險MMORPG：32（↑11）
+
+【P1｜重点关注异动】
+🔥 大幅上涨｜台湾｜iOS畅销榜｜棕色塵埃2- 冒汗心跳的RPG：3（↑83）
+🔥 大幅上涨｜台湾｜iOS畅销榜｜《荒野亂鬥》：4（↑66）
+🔥 大幅上涨｜台湾｜iOS畅销榜｜勝利女神：妮姬：17（↑51）
+🔥 大幅上涨｜台湾｜iOS畅销榜｜戀與深空：8（↑31）
+🔥 大幅上涨｜台湾｜Google免费榜｜Tidy Room!：5（↑18）
+
+【P2｜普通榜单异动】
+🔥 大幅上涨｜台湾｜Google畅销榜｜Umamusume: Pretty Derby：24（↑65）
+🔥 大幅上涨｜台湾｜iOS畅销榜｜巔峰極速：43（↑54）
+🔥 大幅上涨｜台湾｜iOS免费榜｜Cube Smash - Puzzle Game：47（↑52）
+🔥 大幅上涨｜台湾｜iOS免费榜｜棕色塵埃2- 冒汗心跳的RPG：49（↑50）
+🔥 大幅上涨｜台湾｜iOS免费榜｜Hole It 3D：33（↑47）
+🔥 大幅上涨｜台湾｜iOS畅销榜｜NBA巔峰對決：38（↑45）
+🔥 大幅上涨｜台湾｜Google免费榜｜Word Connect Association：49（↑45）
+⚠️ 大幅下跌｜台湾｜Google免费榜｜Stick Hero: Tower Defense：73（↓44）
+🔥 大幅上涨｜台湾｜iOS畅销榜｜TFT: 聯盟戰棋：23（↑39）
+🔥 大幅上涨｜台湾｜Google免费榜｜GOGO! Blast：52（↑38）
+⚠️ 大幅下跌｜台湾｜Google免费榜｜Helicopter Escape 3D：83（↓38）
+🔥 大幅上涨｜台湾｜Google免费榜｜Block Out! - Color Sort Puzzle：33（↑37）
+🔥 大幅上涨｜台湾｜iOS畅销榜｜鳴潮：37（↑36）
+🔥 大幅上涨｜台湾｜iOS免费榜｜レジェンズオンファイア：64（↑36）
+⚠️ 大幅下跌｜台湾｜iOS免费榜｜新武俠大明星-《牧神記》聯動：68（↓36）
+⚠️ 大幅下跌｜台湾｜Google免费榜｜EA SPORTS FC Soccer Mobile 27：90（↓36）
+⚠️ 大幅下跌｜台湾｜Google免费榜｜Solar Smash：96（↓36）
+🆕 新进榜TOP50｜台湾｜iOS免费榜｜16. 愛說不說 2
+🔥 大幅上涨｜台湾｜Google免费榜｜Solitaire - Classic Card Games：61（↑35）
+🔥 大幅上涨｜台湾｜iOS畅销榜｜三國：謀定天下：56（↑34）
+🔥 大幅上涨｜台湾｜Google免费榜｜Mob Control：58（↑34）
+⚠️ 大幅下跌｜台湾｜Google免费榜｜Color Block: Combo Blast：59（↓34）
+另有 101 条异动未展示。
+
+========== 台湾 ==========
+
+【iOS免费榜 TOP20】
+1. Tidy House - 尋物收納整理清潔遊戲 ↑1
+2. 星布谷地 ↓1
+3. Fresh Today: Cozy Supermarket →
+4. 來種水果吧！-甄嬛傳聯動 ↑1
+5. 瘋狂水世界 ↑1
+6. Tidy Room! ↑3
+7. 天外星原：魔女覺醒 →
+8. 砍價大偵探：放大鏡找茬腦筋急轉彎 →
+9. 三國志·戰棋版 ↓5
+10. 食光旅行 →
+11. 最強領主 →
+12. 塔塔冒險隊 ↑2
+13. 悟空与唐僧 ↑21
+14. 我的貓 MyCat ↓2
+15. Block Out! - Color Sort Puzzle ↑4
+16. 愛說不說 2 新入榜
+17. 魔物獵人：旅人 →
+18. 凹嗚殺:狼人在身邊 ↓3
+19. Roblox ↑1
+20. 半夜別修仙 - 少年歌行聯動 ↓7
+
+【iOS畅销榜 TOP20】
+1. 星城－推金城堡．推幣滿載而歸 →
+2. 塔塔冒險隊 ↑8
+3. 棕色塵埃2- 冒汗心跳的RPG ↑83
+4. 《荒野亂鬥》 ↑66
+5. 絕區零 ↓3
+6. 包你發－王識賢、安心亞推薦休閒娛樂城－阿波羅2新機台上線 ↑1
+7. 天堂M ↓3
+8. 戀與深空 ↑31
+9. 麻將明星3缺1 →
+10. Garena 傳說對決：十週年裂隙穿梭版本 ↓7
+11. 寒霜啟示錄 ↓5
+12. 豪神娛樂城 →
+13. 瘋狂水世界 ↓8
+14. Pikmin Bloom ↓3
+15. Kingshot ↓1
+16. PUBG MOBILE：絕地求生M ↓8
+17. 勝利女神：妮姬 ↑51
+18. 嚦咕麻將-戰神賽特、月兔、雷神之錘、麻將、魚機、老虎機 ↓2
+19. 半夜別修仙 - 少年歌行聯動 ↓6
+20. 魔物獵人：旅人 ↓5
+
+【Google免费榜 TOP20】
+1. Block Blast Lite →
+2. Cozy Repair™ ↑5
+3. Roblox →
+4. Meowdoku: Brain Puzzle Games ↓2
+5. Tidy Room! ↑18
+6. Amochiroom Puzzle: Room Sort ↑5
+7. Rotate Rings ↓1
+8. Jelly Busters: Puzzle Game →
+9. Word Jam - Screw Puzzle ↑4
+10. Block Blast! ↓1
+11. Vita Mahjong ↑4
+12. Gossip Harbor: Merge & Story ↑2
+13. Sled Surfers ↑3
+14. Sort Streak: Color Puzzle ↑8
+15. Rope Sort! ↑3
+16. Mahjong Blast ↑5
+17. Bus Fever Party! ↓12
+18. Gangster Miami RP: Grand City ↓14
+19. Royal Smash! - Physics Puzzle →
+20. Paper.io 2 ↓10
+
+【Google畅销榜 TOP20】
+1. MONOPOLY GO! →
+2. Coin Master →
+3. Roblox →
+4. Candy Crush Saga →
+5. Royal Match ↑1
+6. Kingshot ↑1
+7. Gossip Harbor: Merge & Story ↓2
+8. Whiteout Survival →
+9. Township ↑1
+10. Royal Kingdom ↓1
+11. RAID: Shadow Legends →
+12. Pokémon GO ↑1
+13. Disney Solitaire ↓1
+14. Last War:Survival Game ↑1
+15. Total Battle: War Strategy ↓1
+16. Toon Blast →
+17. Evony: The King's Return →
+18. Dice Dreams™️ ↑2
+19. Bingo Blitz™️: Adventure Games →
+20. Last Z: Survival Shooter ↓2
+
+
+========== 重点产品趋势图 ==========
+暂无足够历史数据生成趋势图。
