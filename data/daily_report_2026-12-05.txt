@@ -1,0 +1,167 @@
+【台湾手游榜单监控日报 V2.7】
+日期：2026-12-05
+
+========== 今日业务摘要 ==========
+重点风险/机会：发现 1 条 P0 级重点异动，需要优先关注。
+预注册：今日未抓取到预注册游戏数据。
+重点产品：天堂W：iOS畅销榜第89（↓4，近3日连续下滑；近7日新低）；楓之谷M：iOS畅销榜第14（↑18，近3日连续上升；近7日新高）；寒霜啟示錄：Google畅销榜第8（→，近7日新高）；Last War: Survival：Google畅销榜第16（↓2，近7日新低）
+优先查看：
+P0｜🔥 大幅上涨｜台湾｜iOS畅销榜｜楓之谷M - 奇幻冒險MMORPG：14（↑18）
+P1｜🔥 大幅上涨｜台湾｜iOS免费榜｜BALL x PIT：3（↑97）
+P1｜🔥 大幅上涨｜台湾｜iOS畅销榜｜緋聞港口：合併&故事：8（↑17）
+P1｜🔥 大幅上涨｜台湾｜iOS畅销榜｜Pokémon GO：11（↑15）
+P1｜🔥 大幅上涨｜台湾｜iOS畅销榜｜時尚百貨城：18（↑15）
+
+========== 重点产品监控 ==========
+
+【天堂W】
+台湾｜iOS｜iOS畅销榜：89（↓4；近3日连续下滑；近7日新低）
+
+【楓之谷M】
+台湾｜iOS｜iOS畅销榜：14（↑18；近3日连续上升；近7日新高）
+
+【寒霜啟示錄】
+台湾｜Google｜Google畅销榜：8（→；近7日新高）
+台湾｜iOS｜iOS免费榜：58（↑2）
+台湾｜iOS｜iOS畅销榜：2（↑9）
+
+【Last War: Survival】
+台湾｜Google｜Google畅销榜：16（↓2；近7日新低）
+台湾｜iOS｜iOS畅销榜：45（↑2）
+
+========== 新游预注册监控 ==========
+今日未抓取到预注册游戏数据。
+
+
+========== 榜单异动预警 ==========
+
+【P0｜重点产品大幅波动】
+🔥 大幅上涨｜台湾｜iOS畅销榜｜楓之谷M - 奇幻冒險MMORPG：14（↑18）
+
+【P1｜重点关注异动】
+🔥 大幅上涨｜台湾｜iOS免费榜｜BALL x PIT：3（↑97）
+🔥 大幅上涨｜台湾｜iOS畅销榜｜緋聞港口：合併&故事：8（↑17）
+🔥 大幅上涨｜台湾｜iOS畅销榜｜Pokémon GO：11（↑15）
+🔥 大幅上涨｜台湾｜iOS畅销榜｜時尚百貨城：18（↑15）
+
+【P2｜普通榜单异动】
+🔥 大幅上涨｜台湾｜iOS免费榜｜怪物與我：17（↑82）
+🔥 大幅上涨｜台湾｜iOS免费榜｜Sand Blocks: Drop Puzzle：26（↑69）
+🔥 大幅上涨｜台湾｜iOS畅销榜｜貓咪大戰爭：39（↑56）
+🔥 大幅上涨｜台湾｜Google畅销榜｜GODDESS OF VICTORY: NIKKE：47（↑47）
+🔥 大幅上涨｜台湾｜iOS免费榜｜好萊塢合成：星夢逆襲：51（↑45）
+🆕 新进榜TOP50｜台湾｜iOS免费榜｜7. Cozy Brew Café: 咖啡廳模擬經營
+🔥 大幅上涨｜台湾｜iOS畅销榜｜三國群英傳：策定九州：35（↑44）
+⚠️ 大幅下跌｜台湾｜iOS畅销榜｜鳴潮：76（↓39）
+🔥 大幅上涨｜台湾｜Google免费榜｜Hole it!：61（↑37）
+⚠️ 大幅下跌｜台湾｜iOS免费榜｜Woodle Screw™ Pin： 螺帽與螺栓：82（↓37）
+⚠️ 大幅下跌｜台湾｜Google免费榜｜My KeyCap — ASMR Clicker：91（↓37）
+🔥 大幅上涨｜台湾｜iOS畅销榜｜運氣拚輸贏：26（↑35）
+🔥 大幅上涨｜台湾｜Google免费榜｜Happy Tidy Room：46（↑35）
+⚠️ 大幅下跌｜台湾｜iOS畅销榜｜戀與深空：42（↓34）
+🔥 大幅上涨｜台湾｜iOS畅销榜｜夢想小鎮 (Township)：53（↑33）
+⚠️ 大幅下跌｜台湾｜iOS免费榜｜大陸冒險: 米拉奇：90（↓32）
+🔥 大幅上涨｜台湾｜Google免费榜｜Sea Playground: Ship Sandbox：62（↑31）
+⚠️ 大幅下跌｜台湾｜Google免费榜｜Subway Surfers：81（↓31）
+⚠️ 大幅下跌｜台湾｜iOS免费榜｜藍色星原：旅謠：93（↓30）
+🔥 大幅上涨｜台湾｜iOS畅销榜｜決勝時刻: Mobile - Garena：30（↑29）
+🔥 大幅上涨｜台湾｜iOS免费榜｜飯店奇旅：65（↑29）
+⚠️ 大幅下跌｜台湾｜Google免费榜｜Brain Puzzle 3: Crazy Mind：77（↓29）
+🔥 大幅上涨｜台湾｜iOS免费榜｜Jelly Busters: 方塊大作戰：38（↑28）
+⚠️ 大幅下跌｜台湾｜Google免费榜｜Color by Number：Coloring Games：71（↓28）
+⚠️ 大幅下跌｜台湾｜iOS畅销榜｜嘎嘎特攻：83（↓28）
+另有 96 条异动未展示。
+
+========== 台湾 ==========
+
+【iOS免费榜 TOP20】
+1. Tidy House - 尋物收納整理清潔遊戲 →
+2. 星布谷地 →
+3. BALL x PIT ↑97
+4. 砍價大偵探：放大鏡找茬腦筋急轉彎 ↑4
+5. 天外星原：魔女覺醒 ↑2
+6. 瘋狂水世界 ↓1
+7. Cozy Brew Café: 咖啡廳模擬經營 新入榜
+8. Tidy Room! ↓2
+9. 最強領主 ↑2
+10. 來種水果吧！-甄嬛傳聯動 ↓6
+11. 食光旅行 ↓1
+12. 塔塔冒險隊 →
+13. Fresh Today: Cozy Supermarket ↓10
+14. 三國志·戰棋版 ↓5
+15. Block Out! - Color Sort Puzzle →
+16. Roblox ↑3
+17. 怪物與我 ↑82
+18. 半夜別修仙 - 少年歌行聯動 ↑2
+19. 凹嗚殺:狼人在身邊 ↓1
+20. Tricky Puzzle 2: 腦力測驗 ↑14
+
+【iOS畅销榜 TOP20】
+1. 星城－推金城堡．推幣滿載而歸 →
+2. 寒霜啟示錄 ↑9
+3. 包你發－王識賢、安心亞推薦休閒娛樂城－阿波羅2新機台上線 ↑3
+4. 塔塔冒險隊 ↓2
+5. 豪神娛樂城 ↑7
+6. Pikmin Bloom ↑8
+7. Garena 傳說對決：十週年裂隙穿梭版本 ↑3
+8. 緋聞港口：合併&故事 ↑17
+9. Kingshot ↑6
+10. 麻將明星3缺1 ↓1
+11. Pokémon GO ↑15
+12. PUBG MOBILE：絕地求生M ↑4
+13. 棕色塵埃2- 冒汗心跳的RPG ↓10
+14. 楓之谷M - 奇幻冒險MMORPG ↑18
+15. 《荒野亂鬥》 ↓11
+16. 糖果傳奇 ↑5
+17. 魔物獵人：旅人 ↑3
+18. 時尚百貨城 ↑15
+19. 金好運-老虎機、捕魚機、戰神賽特、吉宗、麻將、柏青哥娛樂首選 ↑5
+20. 天堂M ↓13
+
+【Google免费榜 TOP20】
+1. Block Blast Lite →
+2. Amochiroom Puzzle: Room Sort ↑4
+3. Cozy Repair™ ↓1
+4. Roblox ↓1
+5. Meowdoku: Brain Puzzle Games ↓1
+6. Word Jam - Screw Puzzle ↑3
+7. Tidy Room! ↓2
+8. Vita Mahjong ↑3
+9. Rotate Rings ↓2
+10. Block Blast! →
+11. Gossip Harbor: Merge & Story ↑1
+12. Mahjong Blast ↑4
+13. Sort Streak: Color Puzzle ↑1
+14. Sled Surfers ↓1
+15. Jelly Busters: Puzzle Game ↓7
+16. Rope Sort! ↓1
+17. Gangster Miami RP: Grand City ↑1
+18. Chess - Play and Learn Online ↑5
+19. Bus Fever Party! ↓2
+20. Pocket Sort: Coin Merge Puzzle ↑1
+
+【Google畅销榜 TOP20】
+1. MONOPOLY GO! →
+2. Roblox ↑1
+3. Candy Crush Saga ↑1
+4. Kingshot ↑2
+5. Coin Master ↓3
+6. Royal Match ↓1
+7. Gossip Harbor: Merge & Story →
+8. Whiteout Survival →
+9. Township →
+10. Royal Kingdom →
+11. Pokémon GO ↑1
+12. RAID: Shadow Legends ↓1
+13. Toon Blast ↑3
+14. Disney Solitaire ↓1
+15. Total Battle: War Strategy →
+16. Last War:Survival Game ↓2
+17. Evony: The King's Return →
+18. Umamusume: Pretty Derby ↑6
+19. Last Z: Survival Shooter ↑1
+20. Bingo Blitz™️: Adventure Games ↓1
+
+
+========== 重点产品趋势图 ==========
+暂无足够历史数据生成趋势图。
