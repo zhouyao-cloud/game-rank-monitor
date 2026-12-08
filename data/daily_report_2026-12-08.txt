@@ -1,0 +1,162 @@
+【台湾手游榜单监控日报 V2.7】
+日期：2026-12-08
+
+========== 今日业务摘要 ==========
+重点风险/机会：发现 1 条 P0 级重点异动，需要优先关注。
+预注册：今日未抓取到预注册游戏数据。
+重点产品：楓之谷M：iOS畅销榜第39（↓10，近3日连续下滑）；寒霜啟示錄：Google畅销榜第9（→，近7日新低）；Last War: Survival：Google畅销榜第18（→，近7日新低）
+优先查看：
+P0｜⚠️ 大幅下跌｜台湾｜iOS畅销榜｜楓之谷M - 奇幻冒險MMORPG：39（↓10）
+P1｜🔥 大幅上涨｜台湾｜iOS畅销榜｜神魔之塔：1（↑36）
+P1｜🔥 大幅上涨｜台湾｜iOS畅销榜｜塔塔冒險隊：4（↑10）
+
+========== 重点产品监控 ==========
+
+【楓之谷M】
+台湾｜iOS｜iOS畅销榜：39（↓10；近3日连续下滑）
+
+【寒霜啟示錄】
+台湾｜Google｜Google畅销榜：9（→；近7日新低）
+台湾｜iOS｜iOS免费榜：44（↑1）
+台湾｜iOS｜iOS畅销榜：5（↓3）
+
+【Last War: Survival】
+台湾｜Google｜Google畅销榜：18（→；近7日新低）
+台湾｜iOS｜iOS畅销榜：25（↑1；近3日连续上升；近7日新高）
+
+========== 新游预注册监控 ==========
+今日未抓取到预注册游戏数据。
+
+
+========== 榜单异动预警 ==========
+
+【P0｜重点产品大幅波动】
+⚠️ 大幅下跌｜台湾｜iOS畅销榜｜楓之谷M - 奇幻冒險MMORPG：39（↓10）
+
+【P1｜重点关注异动】
+🔥 大幅上涨｜台湾｜iOS畅销榜｜神魔之塔：1（↑36）
+🔥 大幅上涨｜台湾｜iOS畅销榜｜塔塔冒險隊：4（↑10）
+
+【P2｜普通榜单异动】
+🔥 大幅上涨｜台湾｜iOS畅销榜｜Clash Royale - 皇室戰爭：33（↑62）
+🔥 大幅上涨｜台湾｜iOS免费榜｜拔粉刺達人 - 草莓鼻掰掰：37（↑49）
+⚠️ 大幅下跌｜台湾｜Google免费榜｜MemeMix Challenge: Funny Party：94（↓42）
+⚠️ 大幅下跌｜台湾｜iOS免费榜｜人人有功練：懦夫救星：89（↓40）
+🔥 大幅上涨｜台湾｜iOS免费榜｜Vita 麻將：38（↑35）
+🔥 大幅上涨｜台湾｜iOS免费榜｜貓咪大戰爭：66（↑33）
+🔥 大幅上涨｜台湾｜iOS免费榜｜神話倖存者 (Mythic Survivors)：34（↑32）
+🔥 大幅上涨｜台湾｜Google免费榜｜Hole.io - Original Hole Game：65（↑32）
+🔥 大幅上涨｜台湾｜iOS免费榜｜Jelly Busters: 方塊大作戰：39（↑30）
+⚠️ 大幅下跌｜台湾｜iOS免费榜｜BALL x PIT：45（↓29）
+⚠️ 大幅下跌｜台湾｜iOS畅销榜｜貓咪大戰爭：76（↓28）
+🔥 大幅上涨｜台湾｜Google免费榜｜Solar Smash：54（↑27）
+⚠️ 大幅下跌｜台湾｜iOS免费榜｜王國W：血盟之誓：58（↓26）
+🔥 大幅上涨｜台湾｜iOS畅销榜｜夢幻茶樓：42（↑25）
+⚠️ 大幅下跌｜台湾｜iOS免费榜｜Garena® 三角洲行動：87（↓25）
+⚠️ 大幅下跌｜台湾｜Google免费榜｜8 Ball Pool：87（↓25）
+⚠️ 大幅下跌｜台湾｜Google免费榜｜Parking Loop：90（↓25）
+⚠️ 大幅下跌｜台湾｜Google免费榜｜Business World: Poor to Rich：95（↓25）
+⚠️ 大幅下跌｜台湾｜Google免费榜｜Relax Mini Games：70（↓24）
+🔥 大幅上涨｜台湾｜iOS免费榜｜裝備仔: OVERGEARED：36（↑23）
+🔥 大幅上涨｜台湾｜iOS畅销榜｜Dark War:Survival：69（↑23）
+🔥 大幅上涨｜台湾｜iOS畅销榜｜王國W：血盟之誓：32（↑22）
+⚠️ 大幅下跌｜台湾｜iOS免费榜｜《荒野亂鬥》：72（↓22）
+🔥 大幅上涨｜台湾｜iOS免费榜｜Card of Demon Slayer: 牌組構築×肉鴿：56（↑21）
+🔥 大幅上涨｜台湾｜Google免费榜｜Tricky Brain: Annoying Puzzle：64（↑21）
+🔥 大幅上涨｜台湾｜Google畅销榜｜Clash Royale：75（↑21）
+🔥 大幅上涨｜台湾｜Google免费榜｜Melon Sandbox：78（↑21）
+另有 61 条异动未展示。
+
+========== 台湾 ==========
+
+【iOS免费榜 TOP20】
+1. Tidy House - 尋物收納整理清潔遊戲 →
+2. EGINQUEST：木蝦釣軟絲 ↑2
+3. 星布谷地 ↓1
+4. 砍價大偵探：放大鏡找茬腦筋急轉彎 ↑4
+5. 瘋狂水世界 ↑2
+6. 天外星原：魔女覺醒 →
+7. Cozy Brew Café: 咖啡廳模擬經營 ↓4
+8. 三國志·戰棋版 ↑1
+9. Tidy Room! ↑1
+10. 最強領主 ↑4
+11. Block Out! - Color Sort Puzzle ↑1
+12. 塔塔冒險隊 ↑1
+13. 來種水果吧！-甄嬛傳聯動 ↓2
+14. 食光旅行 ↑1
+15. Roblox ↑2
+16. Tricky Puzzle 2: 腦力測驗 ↑2
+17. Bus Fever Party! 巴士塞車 ↑2
+18. Slice Away! - Physics Puzzle ↑5
+19. 競技麻將2 ↓14
+20. Meowdoku! ↑2
+
+【iOS畅销榜 TOP20】
+1. 神魔之塔 ↑36
+2. 星城 - 老虎機、捕魚機、百家樂、推幣機 ↓1
+3. Garena 傳說對決：十週年裂隙穿梭版本 ↑8
+4. 塔塔冒險隊 ↑10
+5. 寒霜啟示錄 ↓3
+6. PUBG MOBILE：絕地求生M →
+7. 包你發－王識賢推薦休閒娛樂城－老虎機、捕魚機、麻將、刮刮樂 →
+8. 緋聞港口：合併&故事 ↓4
+9. Pikmin Bloom ↓6
+10. Kingshot ↓5
+11. 麻將明星3缺1 ↓3
+12. 豪神娛樂城 ↓3
+13. 瘋狂水世界 ↓3
+14. 最強領主 ↑4
+15. 嚦咕麻將-戰神賽特、月兔、雷神之錘、麻將、魚機、老虎機 ↓2
+16. 糖果傳奇 ↓4
+17. 三國志·戰棋版 ↓2
+18. 半夜別修仙 - 少年歌行聯動 ↑1
+19. 楓之谷：放置冒險記 ↓3
+20. 金好運-老虎機、捕魚機、戰神賽特、吉宗、麻將、柏青哥娛樂首選 ↑2
+
+【Google免费榜 TOP20】
+1. Amochiroom Puzzle: Room Sort →
+2. Block Blast Lite ↑1
+3. Roblox ↓1
+4. Meowdoku: Brain Puzzle Games →
+5. Block Blast! ↑4
+6. Vita Mahjong ↑4
+7. Fortnite ↑1
+8. Word Jam - Screw Puzzle ↓2
+9. Gossip Harbor: Merge & Story ↑2
+10. Sled Surfers ↑2
+11. Paper.io 2 ↑2
+12. Tidy Room! ↓7
+13. Block Craft 3D：Building Game ↑4
+14. Cozy Repair™ ↓7
+15. Rotate Rings ↓1
+16. Chess - Play and Learn Online ↓1
+17. CubeAway - 3DPuzzle ↑10
+18. Mahjong Blast ↓2
+19. Gangster Miami RP: Grand City ↑7
+20. Sort Streak: Color Puzzle ↓1
+
+【Google畅销榜 TOP20】
+1. MONOPOLY GO! →
+2. Roblox →
+3. Candy Crush Saga ↑1
+4. Gossip Harbor: Merge & Story ↓1
+5. Township →
+6. Royal Match →
+7. Coin Master ↑1
+8. Kingshot ↓1
+9. Whiteout Survival →
+10. Royal Kingdom →
+11. Pokémon GO →
+12. Evony: The King's Return ↑2
+13. Toon Blast →
+14. RAID: Shadow Legends ↓2
+15. Umamusume: Pretty Derby ↑2
+16. Disney Solitaire ↓1
+17. Total Battle: Strategy Games ↓1
+18. Last War:Survival Game →
+19. Last Z: Survival Shooter →
+20. Cashman Casino Slots Games ↑2
+
+
+========== 重点产品趋势图 ==========
+暂无足够历史数据生成趋势图。
