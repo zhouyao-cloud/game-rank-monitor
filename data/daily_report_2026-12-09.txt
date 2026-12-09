@@ -1,0 +1,165 @@
+【台湾手游榜单监控日报 V2.7】
+日期：2026-12-09
+
+========== 今日业务摘要 ==========
+重点风险/机会：发现 1 条 P0 级重点异动，需要优先关注。
+预注册：今日未抓取到预注册游戏数据。
+重点产品：天堂W：iOS畅销榜第65（↑17，近3日连续上升；近7日新高）；楓之谷M：iOS畅销榜第43（↓4，近3日连续下滑；近7日新低）；寒霜啟示錄：Google畅销榜第10（↓1，近7日新低）；Last War: Survival：Google畅销榜第17（↑1）
+优先查看：
+P0｜🔥 大幅上涨｜台湾｜iOS畅销榜｜天堂W：65（↑17）
+P1｜🔥 大幅上涨｜台湾｜iOS免费榜｜拔粉刺達人 - 草莓鼻掰掰：6（↑31）
+P1｜🔥 大幅上涨｜台湾｜iOS畅销榜｜同盟塔防戰：並肩作戰：17（↑20）
+
+========== 重点产品监控 ==========
+
+【天堂W】
+台湾｜iOS｜iOS畅销榜：65（↑17；近3日连续上升；近7日新高）
+
+【楓之谷M】
+台湾｜iOS｜iOS畅销榜：43（↓4；近3日连续下滑；近7日新低）
+
+【寒霜啟示錄】
+台湾｜Google｜Google畅销榜：10（↓1；近7日新低）
+台湾｜iOS｜iOS免费榜：50（↓6）
+台湾｜iOS｜iOS畅销榜：5（→）
+
+【Last War: Survival】
+台湾｜Google｜Google畅销榜：17（↑1）
+台湾｜iOS｜iOS畅销榜：30（↓5）
+
+========== 新游预注册监控 ==========
+今日未抓取到预注册游戏数据。
+
+
+========== 榜单异动预警 ==========
+
+【P0｜重点产品大幅波动】
+🔥 大幅上涨｜台湾｜iOS畅销榜｜天堂W：65（↑17）
+
+【P1｜重点关注异动】
+🔥 大幅上涨｜台湾｜iOS免费榜｜拔粉刺達人 - 草莓鼻掰掰：6（↑31）
+🔥 大幅上涨｜台湾｜iOS畅销榜｜同盟塔防戰：並肩作戰：17（↑20）
+
+【P2｜普通榜单异动】
+🔥 大幅上涨｜台湾｜iOS畅销榜｜世界之外：28（↑68）
+🔥 大幅上涨｜台湾｜iOS畅销榜｜裝備仔: OVERGEARED：36（↑47）
+🆕 新进榜TOP50｜台湾｜iOS免费榜｜5. Yamanote Run: Train Simulator
+🔥 大幅上涨｜台湾｜iOS免费榜｜貓咪大戰爭：22（↑44）
+⚠️ 大幅下跌｜台湾｜iOS免费榜｜Line Tangle - 解繩子連連消 顏色配對闖關：89（↓41）
+⚠️ 大幅下跌｜台湾｜iOS免费榜｜超能戰爭：100（↓41）
+⚠️ 大幅下跌｜台湾｜iOS免费榜｜星辰騎士：像素二次元RPG：92（↓37）
+⚠️ 大幅下跌｜台湾｜iOS免费榜｜凹嗚殺:狼人在身邊：55（↓32）
+⚠️ 大幅下跌｜台湾｜iOS免费榜｜Sandy Bus: Masterpiece：98（↓31）
+🔥 大幅上涨｜台湾｜Google免费榜｜Business World: Poor to Rich：66（↑29）
+🔥 大幅上涨｜台湾｜Google免费榜｜Coin Bounce：73（↑27）
+⚠️ 大幅下跌｜台湾｜Google免费榜｜Mob Control：82（↓25）
+⚠️ 大幅下跌｜台湾｜Google免费榜｜My KeyCap — ASMR Clicker：99（↓23）
+⚠️ 大幅下跌｜台湾｜Google畅销榜｜Hay Day：67（↓22）
+🔥 大幅上涨｜台湾｜iOS畅销榜｜野蠻世界-HUGA、捕魚機、麻將：73（↑22）
+⚠️ 大幅下跌｜台湾｜Google免费榜｜Tricky Brain: Annoying Puzzle：86（↓22）
+⚠️ 大幅下跌｜台湾｜iOS免费榜｜BALL x PIT：66（↓21）
+⚠️ 大幅下跌｜台湾｜iOS畅销榜｜巔峰極速：92（↓21）
+🔥 大幅上涨｜台湾｜iOS免费榜｜麻將明星3缺1：75（↑20）
+🔥 大幅上涨｜台湾｜iOS畅销榜｜天天玩樂園 (Play Together)：79（↑20）
+⚠️ 大幅下跌｜台湾｜iOS免费榜｜解憂夢幻島：97（↓20）
+⚠️ 大幅下跌｜台湾｜Google免费榜｜Aquapark.io：100（↓20）
+🔥 大幅上涨｜台湾｜Google免费榜｜Just a Rock：50（↑19）
+⚠️ 大幅下跌｜台湾｜iOS畅销榜｜RO仙境傳説：世界之旅：62（↓19）
+⚠️ 大幅下跌｜台湾｜Google免费榜｜Snake Clash!：78（↓19）
+⚠️ 大幅下跌｜台湾｜Google畅销榜｜Umamusume: Pretty Derby：33（↓18）
+⚠️ 大幅下跌｜台湾｜iOS畅销榜｜Clash Royale - 皇室戰爭：51（↓18）
+另有 60 条异动未展示。
+
+========== 台湾 ==========
+
+【iOS免费榜 TOP20】
+1. Tidy House - 尋物收納整理清潔遊戲 →
+2. EGINQUEST：木蝦釣軟絲 →
+3. 星布谷地 →
+4. 砍價大偵探：放大鏡找茬腦筋急轉彎 →
+5. Yamanote Run: Train Simulator 新入榜
+6. 拔粉刺達人 - 草莓鼻掰掰 ↑31
+7. 瘋狂水世界 ↓2
+8. 天外星原：魔女覺醒 ↓2
+9. Tidy Room! →
+10. 最強領主 →
+11. Block Out! - Color Sort Puzzle →
+12. 三國志·戰棋版 ↓4
+13. 塔塔冒險隊 ↓1
+14. 競技麻將2 ↑5
+15. Cozy Brew Café: 咖啡廳模擬經營 ↓8
+16. 來種水果吧！-甄嬛傳聯動 ↓3
+17. 食光旅行 ↓3
+18. Roblox ↓3
+19. Tricky Puzzle 2: 腦力測驗 ↓3
+20. Slice Away! - Physics Puzzle ↓2
+
+【iOS畅销榜 TOP20】
+1. 星城 - 老虎機、捕魚機、百家樂、推幣機 ↑1
+2. 神魔之塔 ↓1
+3. Garena 傳說對決：十週年裂隙穿梭版本 →
+4. 塔塔冒險隊 →
+5. 寒霜啟示錄 →
+6. 包你發－王識賢推薦休閒娛樂城－老虎機、捕魚機、麻將、刮刮樂 ↑1
+7. 緋聞港口：合併&故事 ↑1
+8. 麻將明星3缺1 ↑3
+9. Pikmin Bloom →
+10. PUBG MOBILE：絕地求生M ↓4
+11. Kingshot ↓1
+12. 豪神娛樂城 →
+13. 嚦咕麻將-戰神賽特、月兔、雷神之錘、麻將、魚機、老虎機 ↑2
+14. 瘋狂水世界 ↓1
+15. 糖果傳奇 ↑1
+16. 最強領主 ↓2
+17. 同盟塔防戰：並肩作戰 ↑20
+18. 半夜別修仙 - 少年歌行聯動 →
+19. 天堂M ↑2
+20. Pokémon GO ↑3
+
+【Google免费榜 TOP20】
+1. Amochiroom Puzzle: Room Sort →
+2. Roblox ↑1
+3. Block Blast Lite ↓1
+4. Meowdoku: Brain Puzzle Games →
+5. Block Blast! →
+6. Word Jam - Screw Puzzle ↑2
+7. Vita Mahjong ↓1
+8. Tidy Room! ↑4
+9. Gossip Harbor: Merge & Story →
+10. Paper.io 2 ↑1
+11. Fortnite ↓4
+12. Sled Surfers ↓2
+13. Cozy Repair™ ↑1
+14. Find The Cat 2 - Spot It! ↑12
+15. Block Craft 3D：Building Game ↓2
+16. Chess - Play and Learn Online →
+17. Mahjong Blast ↑1
+18. Rotate Rings ↓3
+19. Tank Busters: Cannon Battle ↑6
+20. Sort Streak: Color Puzzle →
+
+【Google畅销榜 TOP20】
+1. MONOPOLY GO! →
+2. Roblox →
+3. Gossip Harbor: Merge & Story ↑1
+4. Candy Crush Saga ↓1
+5. Township →
+6. Royal Match →
+7. Coin Master →
+8. Royal Kingdom ↑2
+9. Kingshot ↓1
+10. Whiteout Survival ↓1
+11. Pokémon GO →
+12. Evony: The King's Return →
+13. Toon Blast →
+14. Total Battle: Strategy Games ↑3
+15. Disney Solitaire ↑1
+16. RAID: Shadow Legends ↓2
+17. Last War:Survival Game ↑1
+18. Last Z: Survival Shooter ↑1
+19. Cashman Casino Slots Games ↑1
+20. Bingo Blitz™️: Adventure Games ↑4
+
+
+========== 重点产品趋势图 ==========
+暂无足够历史数据生成趋势图。
