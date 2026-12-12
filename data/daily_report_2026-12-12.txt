@@ -1,0 +1,163 @@
+【台湾手游榜单监控日报 V2.7】
+日期：2026-12-12
+
+========== 今日业务摘要 ==========
+重点风险/机会：发现 1 条 P0 级重点异动，需要优先关注。
+预注册：今日未抓取到预注册游戏数据。
+重点产品：楓之谷M：iOS畅销榜第10（↑46，近7日新高）；寒霜啟示錄：Google畅销榜第10（→，近7日新低）；Last War: Survival：Google畅销榜第16（→，近7日新高）
+优先查看：
+P0｜🔥 大幅上涨｜台湾｜iOS畅销榜｜楓之谷M - 奇幻冒險MMORPG：10（↑46）
+P1｜🔥 大幅上涨｜台湾｜iOS畅销榜｜Roblox：5（↑26）
+P1｜🔥 大幅上涨｜台湾｜Google免费榜｜Pocket Sort: Coin Merge Puzzle：10（↑18）
+P1｜🔥 大幅上涨｜台湾｜iOS畅销榜｜Pokémon GO：6（↑12）
+
+========== 重点产品监控 ==========
+
+【楓之谷M】
+台湾｜iOS｜iOS畅销榜：10（↑46；近7日新高）
+
+【寒霜啟示錄】
+台湾｜Google｜Google畅销榜：10（→；近7日新低）
+台湾｜iOS｜iOS免费榜：43（↑3；近3日连续上升）
+台湾｜iOS｜iOS畅销榜：2（↑1；近3日连续上升；近7日新高）
+
+【Last War: Survival】
+台湾｜Google｜Google畅销榜：16（→；近7日新高）
+台湾｜iOS｜iOS畅销榜：42（↓3；近3日连续下滑）
+
+========== 新游预注册监控 ==========
+今日未抓取到预注册游戏数据。
+
+
+========== 榜单异动预警 ==========
+
+【P0｜重点产品大幅波动】
+🔥 大幅上涨｜台湾｜iOS畅销榜｜楓之谷M - 奇幻冒險MMORPG：10（↑46）
+
+【P1｜重点关注异动】
+🔥 大幅上涨｜台湾｜iOS畅销榜｜Roblox：5（↑26）
+🔥 大幅上涨｜台湾｜Google免费榜｜Pocket Sort: Coin Merge Puzzle：10（↑18）
+🔥 大幅上涨｜台湾｜iOS畅销榜｜Pokémon GO：6（↑12）
+
+【P2｜普通榜单异动】
+⚠️ 大幅下跌｜台湾｜iOS免费榜｜Skyscraper Simulator：95（↓60）
+⚠️ 大幅下跌｜台湾｜iOS免费榜｜Cozy Brew Café: 咖啡廳模擬經營：86（↓49）
+🔥 大幅上涨｜台湾｜iOS免费榜｜Garena® 三角洲行動：42（↑45）
+🔥 大幅上涨｜台湾｜iOS畅销榜｜信長之野望 真戰：52（↑45）
+🔥 大幅上涨｜台湾｜iOS免费榜｜來自地獄的約定：45（↑43）
+🔥 大幅上涨｜台湾｜iOS免费榜｜Pikmin Bloom：63（↑37）
+🔥 大幅上涨｜台湾｜iOS免费榜｜好萊塢合成：星夢逆襲：41（↑36）
+🔥 大幅上涨｜台湾｜iOS畅销榜｜嘎嘎特攻：59（↑36）
+🔥 大幅上涨｜台湾｜Google免费榜｜My KeyCap — ASMR Clicker：58（↑33）
+⚠️ 大幅下跌｜台湾｜Google免费榜｜Petit Planet：87（↓33）
+🔥 大幅上涨｜台湾｜Google畅销榜｜Fate/Grand Order (English)：65（↑32）
+🔥 大幅上涨｜台湾｜Google免费榜｜Helicopter Escape 3D：30（↑31）
+🔥 大幅上涨｜台湾｜Google免费榜｜Marvel Contest of Champions：47（↑29）
+⚠️ 大幅下跌｜台湾｜iOS免费榜｜刃與三國：烽火爭霸：81（↓29）
+🔥 大幅上涨｜台湾｜iOS免费榜｜Pokémon GO：52（↑28）
+⚠️ 大幅下跌｜台湾｜iOS畅销榜｜第七史詩：86（↓28）
+🔥 大幅上涨｜台湾｜iOS免费榜｜《荒野亂鬥》：32（↑27）
+🔥 大幅上涨｜台湾｜iOS免费榜｜PUBG MOBILE：絕地求生M：66（↑27）
+🆕 新进榜TOP50｜台湾｜iOS免费榜｜25. 洗毯職人
+⚠️ 大幅下跌｜台湾｜iOS免费榜｜Royal Kingdom：51（↓25）
+🔥 大幅上涨｜台湾｜iOS免费榜｜解魔方 - 魔方還原器 - Cube：68（↑25）
+⚠️ 大幅下跌｜台湾｜iOS畅销榜｜逆水寒：79（↓25）
+🔥 大幅上涨｜台湾｜iOS免费榜｜Tricky Puzzle: 一眼就會，玩過都說超上頭！：19（↑23）
+🔥 大幅上涨｜台湾｜iOS免费榜｜Castle Busters：60（↑23）
+⚠️ 大幅下跌｜台湾｜iOS免费榜｜Hole It 3D：70（↓23）
+⚠️ 大幅下跌｜台湾｜Google免费榜｜MANIFESTO Capitalism Roguelike：72（↓23）
+另有 78 条异动未展示。
+
+========== 台湾 ==========
+
+【iOS免费榜 TOP20】
+1. Tidy House - 尋物收納整理清潔遊戲 →
+2. 白銀之城 →
+3. 砍價大偵探：放大鏡找茬腦筋急轉彎 →
+4. 瘋狂水世界 ↑2
+5. 天外星原：魔女覺醒 ↑2
+6. 最強領主 ↓1
+7. 星布谷地 ↓3
+8. 塔塔冒險隊 ↑4
+9. Tidy Room! →
+10. 食光旅行 ↓2
+11. 三國志·戰棋版 →
+12. Tricky Puzzle 2: 腦力測驗 ↑7
+13. Roblox ↑4
+14. Block Out! - Color Sort Puzzle ↓1
+15. 無盡冒險：傳奇航路 ↑3
+16. Meowdoku! ↓1
+17. Block Blast! ↑7
+18. Coin Master - Board Adventure ↓4
+19. Tricky Puzzle: 一眼就會，玩過都說超上頭！ ↑23
+20. EGINQUEST：木蝦釣軟絲 ↓10
+
+【iOS畅销榜 TOP20】
+1. 星城 - 老虎機、捕魚機、百家樂、推幣機 →
+2. 寒霜啟示錄 ↑1
+3. 塔塔冒險隊 ↓1
+4. Pikmin Bloom ↑7
+5. Roblox ↑26
+6. Pokémon GO ↑12
+7. 嚦咕麻將-戰神賽特、月兔、雷神之錘、麻將、魚機、老虎機 ↓1
+8. 包你發－王識賢推薦休閒娛樂城－老虎機、捕魚機、麻將、刮刮樂 ↓4
+9. 緋聞港口：合併&故事 ↑3
+10. 楓之谷M - 奇幻冒險MMORPG ↑46
+11. 麻將明星3缺1 ↓6
+12. 糖果傳奇 ↑2
+13. 時尚百貨城 ↑3
+14. Kingshot ↓4
+15. Garena 傳說對決：十週年裂隙穿梭版本 ↓7
+16. 豪神娛樂城 ↓7
+17. PUBG MOBILE：絕地求生M ↓10
+18. 瘋狂水世界 ↓3
+19. 金好運-老虎機、捕魚機、戰神賽特、吉宗、麻將、柏青哥娛樂首選 ↑2
+20. 神魔之塔 ↓7
+
+【Google免费榜 TOP20】
+1. Tidy Room! →
+2. Roblox →
+3. Block Blast Lite →
+4. Hexa Word - Relaxing Puzzle ↑4
+5. Chess - Play and Learn Online ↑4
+6. Meowdoku: Brain Puzzle Games →
+7. Sled Surfers ↑3
+8. Vita Mahjong ↓4
+9. Block Blast! ↓2
+10. Pocket Sort: Coin Merge Puzzle ↑18
+11. Mahjong Blast ↑1
+12. Gossip Harbor: Merge & Story ↓1
+13. Find The Cat 2 - Spot It! ↓8
+14. Word Tiles - Relaxing Puzzle →
+15. Sort Streak: Color Puzzle ↑1
+16. Fortnite ↓3
+17. Shoot & Hide ↑2
+18. Royal Smash! - Physics Puzzle →
+19. Paper.io 2 ↓2
+20. Rope Sort: Color Sort Puzzle →
+
+【Google畅销榜 TOP20】
+1. MONOPOLY GO! →
+2. Roblox →
+3. Gossip Harbor: Merge & Story →
+4. Candy Crush Saga →
+5. Royal Match ↑1
+6. Township ↓1
+7. Coin Master →
+8. Royal Kingdom →
+9. Kingshot →
+10. Whiteout Survival →
+11. Evony: The King's Return →
+12. Total Battle: Strategy Games ↑1
+13. Pokémon GO ↓1
+14. Disney Solitaire ↑1
+15. Toon Blast ↓1
+16. Last War:Survival Game →
+17. RAID: Shadow Legends →
+18. Last Z: Survival Shooter →
+19. Fishdom →
+20. Dice Dreams™️ ↑4
+
+
+========== 重点产品趋势图 ==========
+暂无足够历史数据生成趋势图。
