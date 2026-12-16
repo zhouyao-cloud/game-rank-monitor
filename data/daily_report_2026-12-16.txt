@@ -1,0 +1,167 @@
+【台湾手游榜单监控日报 V2.7】
+日期：2026-12-16
+
+========== 今日业务摘要 ==========
+重点风险/机会：发现 2 条 P0 级重点异动，需要优先关注。
+预注册：今日未抓取到预注册游戏数据。
+重点产品：天堂W：iOS畅销榜第63（↑30，近7日新高）；楓之谷M：iOS畅销榜第70（↓22，近3日连续下滑；近7日新低）；寒霜啟示錄：Google畅销榜第11（↓1，近7日新低）；Last War: Survival：Google畅销榜第16（↑2，近7日新高）
+优先查看：
+P0｜🔥 大幅上涨｜台湾｜iOS畅销榜｜天堂W：63（↑30）
+P0｜⚠️ 大幅下跌｜台湾｜iOS畅销榜｜楓之谷M - 奇幻冒險MMORPG：70（↓22）
+P1｜🔥 大幅上涨｜台湾｜iOS畅销榜｜Pokémon TCG Pocket：12（↑74）
+P1｜🔥 大幅上涨｜台湾｜iOS畅销榜｜原神：1（↑58）
+P1｜🔥 大幅上涨｜台湾｜iOS免费榜｜ShotZombie：5（↑40）
+
+========== 重点产品监控 ==========
+
+【天堂W】
+台湾｜iOS｜iOS畅销榜：63（↑30；近7日新高）
+
+【楓之谷M】
+台湾｜iOS｜iOS畅销榜：70（↓22；近3日连续下滑；近7日新低）
+
+【寒霜啟示錄】
+台湾｜Google｜Google畅销榜：11（↓1；近7日新低）
+台湾｜iOS｜iOS免费榜：55（↑3；近3日连续上升）
+台湾｜iOS｜iOS畅销榜：5（↓2；近3日连续下滑；近7日新低）
+
+【Last War: Survival】
+台湾｜Google｜Google畅销榜：16（↑2；近7日新高）
+台湾｜iOS｜iOS畅销榜：25（↓1）
+
+========== 新游预注册监控 ==========
+今日未抓取到预注册游戏数据。
+
+
+========== 榜单异动预警 ==========
+
+【P0｜重点产品大幅波动】
+🔥 大幅上涨｜台湾｜iOS畅销榜｜天堂W：63（↑30）
+⚠️ 大幅下跌｜台湾｜iOS畅销榜｜楓之谷M - 奇幻冒險MMORPG：70（↓22）
+
+【P1｜重点关注异动】
+🔥 大幅上涨｜台湾｜iOS畅销榜｜Pokémon TCG Pocket：12（↑74）
+🔥 大幅上涨｜台湾｜iOS畅销榜｜原神：1（↑58）
+🔥 大幅上涨｜台湾｜iOS免费榜｜ShotZombie：5（↑40）
+🔥 大幅上涨｜台湾｜iOS畅销榜｜瑪奇 Mobile：4（↑34）
+🔥 大幅上涨｜台湾｜iOS免费榜｜Light Wars AR: Laser Tag Party：8（↑16）
+
+【P2｜普通榜单异动】
+🔥 大幅上涨｜台湾｜iOS畅销榜｜RO仙境傳說：守護永恆的愛：35（↑64）
+🔥 大幅上涨｜台湾｜iOS畅销榜｜ONE PIECE Bounty Rush：44（↑55）
+🔥 大幅上涨｜台湾｜iOS畅销榜｜The Spike - Volleyball Story：29（↑50）
+🔥 大幅上涨｜台湾｜iOS畅销榜｜三國志・戰略版：34（↑48）
+🔥 大幅上涨｜台湾｜iOS畅销榜｜解憂夢幻島：47（↑41）
+🔥 大幅上涨｜台湾｜iOS免费榜｜飯店奇旅：60（↑40）
+⚠️ 大幅下跌｜台湾｜iOS免费榜｜今日色彩：每日調色挑戰：87（↓39）
+⚠️ 大幅下跌｜台湾｜iOS畅销榜｜LINE 熊大農場：100（↓38）
+🔥 大幅上涨｜台湾｜iOS畅销榜｜兵器王者：鍛造放置RPG：59（↑37）
+🔥 大幅上涨｜台湾｜iOS免费榜｜Jelly Busters: 方塊大作戰：36（↑34）
+🔥 大幅上涨｜台湾｜iOS畅销榜｜hololive Dreams：51（↑34）
+⚠️ 大幅下跌｜台湾｜iOS免费榜｜Yamanote Run: 列車駕駛模擬器：59（↓34）
+🔥 大幅上涨｜台湾｜iOS畅销榜｜締造者：放逐之境：60（↑34）
+🔥 大幅上涨｜台湾｜iOS免费榜｜杯杯啵啵 Cup Cup Pop：24（↑33）
+⚠️ 大幅下跌｜台湾｜iOS免费榜｜無盡冒險：傳奇航路：89（↓33）
+🔥 大幅上涨｜台湾｜iOS畅销榜｜裝備仔: OVERGEARED：43（↑32）
+⚠️ 大幅下跌｜台湾｜iOS畅销榜｜信長之野望 真戰：76（↓30）
+🔥 大幅上涨｜台湾｜iOS免费榜｜Cozy Brew Café: 咖啡廳模擬經營：69（↑28）
+⚠️ 大幅下跌｜台湾｜iOS畅销榜｜星布谷地：99（↓27）
+⚠️ 大幅下跌｜台湾｜iOS畅销榜｜崩壞：星穹鐵道：92（↓26）
+⚠️ 大幅下跌｜台湾｜iOS畅销榜｜《荒野亂鬥》：79（↓25）
+🔥 大幅上涨｜台湾｜iOS免费榜｜裝備仔: OVERGEARED：72（↑24）
+⚠️ 大幅下跌｜台湾｜iOS畅销榜｜夢想小鎮 (Township)：80（↓24）
+另有 58 条异动未展示。
+
+========== 台湾 ==========
+
+【iOS免费榜 TOP20】
+1. Tidy House - 尋物收納整理清潔遊戲 →
+2. 白銀之城 →
+3. 最強領主 →
+4. 瘋狂水世界 →
+5. ShotZombie ↑40
+6. 砍價大偵探：放大鏡找茬腦筋急轉彎 ↓1
+7. 塔塔冒險隊 →
+8. Light Wars AR: Laser Tag Party ↑16
+9. Yarn Sort Craze! ↓3
+10. Block Out! - Color Sort Puzzle ↓1
+11. Tidy Room! ↓3
+12. 天外星原：魔女覺醒 ↓2
+13. Coin Master - Board Adventure ↓2
+14. Tricky Puzzle 2: 腦力測驗 ↓1
+15. Slice Away! - Physics Puzzle ↓3
+16. Meowdoku! ↑1
+17. 星布谷地 ↓2
+18. Roblox ↓4
+19. Bus Fever Party! 巴士塞車 ↓1
+20. 食光旅行 ↓4
+
+【iOS畅销榜 TOP20】
+1. 原神 ↑58
+2. 星城 - 老虎機、捕魚機、百家樂、推幣機 ↓1
+3. Garena 傳說對決：十週年裂隙穿梭版本 ↓1
+4. 瑪奇 Mobile ↑34
+5. 寒霜啟示錄 ↓2
+6. Kingshot ↑8
+7. 麻將明星3缺1 ↓2
+8. 嚦咕麻將-戰神賽特、月兔、雷神之錘、麻將、魚機、老虎機 →
+9. 包你發－王識賢推薦休閒娛樂城－老虎機、捕魚機、麻將、刮刮樂 ↓3
+10. 緋聞港口：合併&故事 ↓3
+11. 塔塔冒險隊 ↑1
+12. Pokémon TCG Pocket ↑74
+13. 豪神娛樂城 ↓3
+14. 白銀之城 ↓10
+15. Pikmin Bloom ↓2
+16. 瘋狂水世界 ↓7
+17. 糖果傳奇 ↓6
+18. 金好運-老虎機、捕魚機、戰神賽特、吉宗、麻將、柏青哥娛樂首選 ↓1
+19. 麻將 神來也麻將－台灣16張、麻雀 ↑1
+20. 最強領主 ↓4
+
+【Google免费榜 TOP20】
+1. Tidy Room! →
+2. Roblox →
+3. Meowdoku: Brain Puzzle Games ↑2
+4. Block Blast Lite ↓1
+5. Sort Streak: Color Puzzle ↑5
+6. Chess - Play and Learn Online →
+7. Hexa Word - Relaxing Puzzle ↑1
+8. Pocket Sort: Coin Merge Puzzle ↓4
+9. Shoot & Hide ↑2
+10. Paper.io 2 ↓3
+11. Sled Surfers ↓2
+12. My KeyCap — ASMR Clicker →
+13. Block Blast! ↑1
+14. Gossip Harbor: Merge & Story ↓1
+15. Vita Mahjong ↑2
+16. Tiny Ride ↓1
+17. Helicopter Escape 3D ↑2
+18. Block Craft 3D：Building Game ↓2
+19. Cozy Repair™ ↓1
+20. Mahjong Blast →
+
+【Google畅销榜 TOP20】
+1. MONOPOLY GO! →
+2. Roblox →
+3. Candy Crush Saga →
+4. Gossip Harbor: Merge & Story →
+5. Royal Match →
+6. Township →
+7. Coin Master →
+8. Royal Kingdom →
+9. Evony: The King's Return →
+10. Kingshot ↑1
+11. Whiteout Survival ↓1
+12. Pokémon GO →
+13. Disney Solitaire ↑1
+14. Total Battle: Strategy Games ↓1
+15. Toon Blast →
+16. Last War:Survival Game ↑2
+17. Last Z: Survival Shooter ↓1
+18. RAID: Shadow Legends ↓1
+19. Dice Dreams™️ →
+20. Gardenscapes ↑1
+
+
+========== 重点产品趋势图 ==========
+暂无足够历史数据生成趋势图。
