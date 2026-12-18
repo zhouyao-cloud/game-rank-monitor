@@ -1,0 +1,167 @@
+【台湾手游榜单监控日报 V2.7】
+日期：2026-12-18
+
+========== 今日业务摘要 ==========
+重点风险/机会：发现 2 条 P0 级重点异动，需要优先关注。
+预注册：今日未抓取到预注册游戏数据。
+重点产品：天堂W：iOS畅销榜第100（↓28，近3日连续下滑；近7日新低）；楓之谷M：iOS畅销榜第55（↓13）；寒霜啟示錄：Google畅销榜第10（↑1，近7日新高）；Last War: Survival：Google畅销榜第15（↑1，近7日新高）
+优先查看：
+P0｜⚠️ 大幅下跌｜台湾｜iOS畅销榜｜天堂W：100（↓28）
+P0｜⚠️ 大幅下跌｜台湾｜iOS畅销榜｜楓之谷M - 奇幻冒險MMORPG：55（↓13）
+P1｜🔥 大幅上涨｜台湾｜iOS畅销榜｜藍色星原：旅謠：14（↑79）
+P1｜🔥 大幅上涨｜台湾｜iOS畅销榜｜《LINE Rangers》×動畫「我的英雄學院」合作活動：5（↑70）
+P1｜🔥 大幅上涨｜台湾｜iOS畅销榜｜RO仙境傳説：世界之旅：8（↑42）
+
+========== 重点产品监控 ==========
+
+【天堂W】
+台湾｜iOS｜iOS畅销榜：100（↓28；近3日连续下滑；近7日新低）
+
+【楓之谷M】
+台湾｜iOS｜iOS畅销榜：55（↓13）
+
+【寒霜啟示錄】
+台湾｜Google｜Google畅销榜：10（↑1；近7日新高）
+台湾｜iOS｜iOS免费榜：57（↑2）
+台湾｜iOS｜iOS畅销榜：7（↓1；近3日连续下滑；近7日新低）
+
+【Last War: Survival】
+台湾｜Google｜Google畅销榜：15（↑1；近7日新高）
+台湾｜iOS｜iOS畅销榜：38（↓6；近3日连续下滑）
+
+========== 新游预注册监控 ==========
+今日未抓取到预注册游戏数据。
+
+
+========== 榜单异动预警 ==========
+
+【P0｜重点产品大幅波动】
+⚠️ 大幅下跌｜台湾｜iOS畅销榜｜天堂W：100（↓28）
+⚠️ 大幅下跌｜台湾｜iOS畅销榜｜楓之谷M - 奇幻冒險MMORPG：55（↓13）
+
+【P1｜重点关注异动】
+🔥 大幅上涨｜台湾｜iOS畅销榜｜藍色星原：旅謠：14（↑79）
+🔥 大幅上涨｜台湾｜iOS畅销榜｜《LINE Rangers》×動畫「我的英雄學院」合作活動：5（↑70）
+🔥 大幅上涨｜台湾｜iOS畅销榜｜RO仙境傳説：世界之旅：8（↑42）
+🔥 大幅上涨｜台湾｜iOS畅销榜｜楓之谷：放置冒險記：4（↑26）
+🔥 大幅上涨｜台湾｜Google免费榜｜Payback 3：7（↑26）
+🔥 大幅上涨｜台湾｜iOS畅销榜｜PUBG MOBILE：絕地求生M：12（↑21）
+
+【P2｜普通榜单异动】
+🔥 大幅上涨｜台湾｜iOS畅销榜｜棕色塵埃2- 冒汗心跳的RPG：25（↑68）
+🆕 新进榜TOP50｜台湾｜iOS免费榜｜3. DynoRacer: Racing & Car Tuning
+🆕 新进榜TOP50｜台湾｜iOS免费榜｜4. 怪物必須死
+⚠️ 大幅下跌｜台湾｜iOS免费榜｜遺棄之地TD：80（↓42）
+🔥 大幅上涨｜台湾｜iOS畅销榜｜薑餅人放置大戰爭 - 餅乾養成RPG：56（↑39）
+⚠️ 大幅下跌｜台湾｜iOS畅销榜｜裝備仔: OVERGEARED：94（↓38）
+⚠️ 大幅下跌｜台湾｜iOS畅销榜｜ONE PIECE Bounty Rush：78（↓37）
+⚠️ 大幅下跌｜台湾｜iOS畅销榜｜明日方舟：75（↓36）
+⚠️ 大幅下跌｜台湾｜iOS畅销榜｜雀魂麻將：97（↓36）
+🔥 大幅上涨｜台湾｜iOS畅销榜｜戰雙帕彌什：46（↑35）
+🔥 大幅上涨｜台湾｜iOS畅销榜｜《英雄聯盟：激鬥峽谷》：35（↑32）
+⚠️ 大幅下跌｜台湾｜iOS畅销榜｜RO仙境傳說：守護永恆的愛：76（↓32）
+⚠️ 大幅下跌｜台湾｜Google免费榜｜My KeyCap — ASMR Clicker：62（↓31）
+⚠️ 大幅下跌｜台湾｜iOS畅销榜｜三國志・戰略版：74（↓31）
+🔥 大幅上涨｜台湾｜iOS畅销榜｜王國W：血盟之誓：33（↑30）
+🔥 大幅上涨｜台湾｜iOS免费榜｜Family Island — Farming game：65（↑30）
+🔥 大幅上涨｜台湾｜iOS免费榜｜The Spike - Volleyball Story：70（↑27）
+🔥 大幅上涨｜台湾｜iOS畅销榜｜燕雲十六聲：52（↑26）
+🔥 大幅上涨｜台湾｜iOS免费榜｜Jelly Busters: 方塊大作戰：21（↑25）
+🔥 大幅上涨｜台湾｜Google免费榜｜Free Fire: Winterlands：55（↑23）
+⚠️ 大幅下跌｜台湾｜iOS畅销榜｜誰來救救我：93（↓23）
+⚠️ 大幅下跌｜台湾｜Google免费榜｜Snake Clash!：99（↓23）
+另有 55 条异动未展示。
+
+========== 台湾 ==========
+
+【iOS免费榜 TOP20】
+1. Tidy House - 尋物收納整理清潔遊戲 →
+2. Light Wars AR: Laser Tag Party ↑3
+3. DynoRacer: Racing & Car Tuning 新入榜
+4. 怪物必須死 新入榜
+5. 白銀之城 ↓3
+6. 最強領主 ↓3
+7. 砍價大偵探：放大鏡找茬腦筋急轉彎 ↓1
+8. 塔塔冒險隊 →
+9. Yarn Sort Craze! →
+10. ShotZombie ↓6
+11. Tidy Room! ↓1
+12. 瘋狂水世界 ↓5
+13. Tricky Puzzle 2: 腦力測驗 →
+14. Block Out! - Color Sort Puzzle ↓2
+15. 天外星原：魔女覺醒 ↓4
+16. 食光旅行 ↑2
+17. Coin Master - Board Adventure ↓3
+18. Meowdoku! ↓3
+19. 凹嗚殺:狼人在身邊 ↑3
+20. Roblox ↓4
+
+【iOS畅销榜 TOP20】
+1. 神魔之塔 ↑1
+2. 星城 - 老虎機、捕魚機、百家樂、推幣機 ↑1
+3. 原神 ↓2
+4. 楓之谷：放置冒險記 ↑26
+5. 《LINE Rangers》×動畫「我的英雄學院」合作活動 ↑70
+6. 塔塔冒險隊 ↓2
+7. 寒霜啟示錄 ↓1
+8. RO仙境傳説：世界之旅 ↑42
+9. 麻將明星3缺1 ↓1
+10. Kingshot ↓1
+11. 緋聞港口：合併&故事 ↓1
+12. PUBG MOBILE：絕地求生M ↑21
+13. 包你發－王識賢推薦休閒娛樂城－老虎機、捕魚機、麻將、刮刮樂 →
+14. 藍色星原：旅謠 ↑79
+15. 嚦咕麻將-戰神賽特、月兔、雷神之錘、麻將、魚機、老虎機 ↓4
+16. 豪神娛樂城 ↓4
+17. 瘋狂水世界 ↓3
+18. Garena 傳說對決：十週年裂隙穿梭版本 ↓13
+19. 最強領主 ↓1
+20. 金好運-老虎機、捕魚機、戰神賽特、吉宗、麻將、柏青哥娛樂首選 ↓3
+
+【Google免费榜 TOP20】
+1. Tidy Room! →
+2. Roblox →
+3. Sort Streak: Color Puzzle ↑1
+4. Meowdoku: Brain Puzzle Games ↓1
+5. Chess - Play and Learn Online →
+6. Hexa Word - Relaxing Puzzle ↑1
+7. Payback 3 ↑26
+8. Mahjong Blast ↑7
+9. Block Blast Lite ↓3
+10. Shoot & Hide ↓2
+11. Pocket Sort: Coin Merge Puzzle ↑1
+12. Vita Mahjong ↑2
+13. Sled Surfers ↓4
+14. Gossip Harbor: Merge & Story ↑2
+15. Block Blast! ↓4
+16. Tiny Ride ↑1
+17. Helicopter Escape 3D ↓4
+18. Royal Smash! - Physics Puzzle ↑2
+19. Paper.io 2 ↓9
+20. Magic Sort! ↑1
+
+【Google畅销榜 TOP20】
+1. MONOPOLY GO! →
+2. Roblox →
+3. Royal Match ↑2
+4. Gossip Harbor: Merge & Story →
+5. Candy Crush Saga ↓2
+6. Township →
+7. Coin Master →
+8. Royal Kingdom →
+9. Kingshot →
+10. Whiteout Survival ↑1
+11. Evony: The King's Return ↓1
+12. Disney Solitaire →
+13. Total Battle: Strategy Games →
+14. Pokémon GO →
+15. Last War:Survival Game ↑1
+16. Toon Blast ↓1
+17. Last Z: Survival Shooter →
+18. Dice Dreams™️ →
+19. RAID: Shadow Legends →
+20. Gardenscapes →
+
+
+========== 重点产品趋势图 ==========
+暂无足够历史数据生成趋势图。
