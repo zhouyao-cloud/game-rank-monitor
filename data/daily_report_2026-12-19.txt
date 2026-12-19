@@ -1,0 +1,165 @@
+【台湾手游榜单监控日报 V2.7】
+日期：2026-12-19
+
+========== 今日业务摘要 ==========
+重点风险/机会：发现 1 条 P0 级重点异动，需要优先关注。
+预注册：今日未抓取到预注册游戏数据。
+重点产品：天堂W：iOS畅销榜第76（↑24）；楓之谷M：iOS畅销榜第55（→）；寒霜啟示錄：Google畅销榜第10（→，近7日新高）；Last War: Survival：Google畅销榜第13（↑2，近3日连续上升；近7日新高）
+优先查看：
+P0｜🔥 大幅上涨｜台湾｜iOS畅销榜｜天堂W：76（↑24）
+P1｜🔥 大幅上涨｜台湾｜iOS畅销榜｜貓咪大戰爭：7（↑87）
+P1｜🔥 大幅上涨｜台湾｜iOS畅销榜｜《英雄聯盟：激鬥峽谷》：2（↑33）
+
+========== 重点产品监控 ==========
+
+【天堂W】
+台湾｜iOS｜iOS畅销榜：76（↑24）
+
+【楓之谷M】
+台湾｜iOS｜iOS畅销榜：55（→）
+
+【寒霜啟示錄】
+台湾｜Google｜Google畅销榜：10（→；近7日新高）
+台湾｜iOS｜iOS免费榜：58（↓1）
+台湾｜iOS｜iOS畅销榜：6（↑1）
+
+【Last War: Survival】
+台湾｜Google｜Google畅销榜：13（↑2；近3日连续上升；近7日新高）
+台湾｜iOS｜iOS畅销榜：36（↑2）
+
+========== 新游预注册监控 ==========
+今日未抓取到预注册游戏数据。
+
+
+========== 榜单异动预警 ==========
+
+【P0｜重点产品大幅波动】
+🔥 大幅上涨｜台湾｜iOS畅销榜｜天堂W：76（↑24）
+
+【P1｜重点关注异动】
+🔥 大幅上涨｜台湾｜iOS畅销榜｜貓咪大戰爭：7（↑87）
+🔥 大幅上涨｜台湾｜iOS畅销榜｜《英雄聯盟：激鬥峽谷》：2（↑33）
+
+【P2｜普通榜单异动】
+🔥 大幅上涨｜台湾｜Google免费榜｜Light Wars AR: Laser Tag Party：12（↑72）
+🆕 新进榜TOP50｜台湾｜iOS免费榜｜6. 鬥陣派出所：警警有條
+🔥 大幅上涨｜台湾｜iOS畅销榜｜Sky光·遇：44（↑44）
+🆕 新进榜TOP50｜台湾｜iOS免费榜｜12. Badminton 27: 羽球遊戲
+⚠️ 大幅下跌｜台湾｜Google畅销榜｜Fate/Grand Order (English)：72（↓33）
+⚠️ 大幅下跌｜台湾｜iOS畅销榜｜戰雙帕彌什：78（↓32）
+⚠️ 大幅下跌｜台湾｜Google免费榜｜Brain Puzzle: Tricky Test：98（↓32）
+🔥 大幅上涨｜台湾｜iOS畅销榜｜決勝時刻: Mobile - Garena：38（↑29）
+🔥 大幅上涨｜台湾｜iOS免费榜｜Base Demolish：23（↑28）
+🔥 大幅上涨｜台湾｜iOS免费榜｜Garena® 三角洲行動：66（↑28）
+🔥 大幅上涨｜台湾｜iOS免费榜｜美食之星:合併與烹飪：36（↑27）
+🔥 大幅上涨｜台湾｜iOS免费榜｜Pigment 色彩配對拼圖：71（↑27）
+🔥 大幅上涨｜台湾｜Google免费榜｜Idle Engine Simulator: Tycoon：71（↑25）
+🔥 大幅上涨｜台湾｜iOS畅销榜｜伊莫：75（↑25）
+⚠️ 大幅下跌｜台湾｜Google免费榜｜Viral Streamer: Idle Clicker：81（↓25）
+🔥 大幅上涨｜台湾｜iOS畅销榜｜夢幻茶樓：65（↑24）
+🔥 大幅上涨｜台湾｜iOS免费榜｜暗之流：燼恪：68（↑23）
+⚠️ 大幅下跌｜台湾｜iOS畅销榜｜薑餅人放置大戰爭 - 餅乾養成RPG：79（↓23）
+⚠️ 大幅下跌｜台湾｜iOS免费榜｜貓咪大戰爭：99（↓23）
+⚠️ 大幅下跌｜台湾｜Google免费榜｜Z Route: Redemption：99（↓23）
+🔥 大幅上涨｜台湾｜iOS畅销榜｜怪物彈珠：67（↑22）
+⚠️ 大幅下跌｜台湾｜iOS畅销榜｜Garena 極速領域：八週年慶：98（↓22）
+⚠️ 大幅下跌｜台湾｜iOS免费榜｜ShotZombie：31（↓21）
+🔥 大幅上涨｜台湾｜Google畅销榜｜PUBG MOBILE：65（↑21）
+⚠️ 大幅下跌｜台湾｜iOS免费榜｜Hole It 3D：75（↓21）
+⚠️ 大幅下跌｜台湾｜iOS免费榜｜阿糯小屋：房間收納 (Amochiroom)：100（↓21）
+🔥 大幅上涨｜台湾｜Google免费榜｜Hole it!：70（↑20）
+另有 75 条异动未展示。
+
+========== 台湾 ==========
+
+【iOS免费榜 TOP20】
+1. Light Wars AR: Laser Tag Party ↑1
+2. Tidy House - 尋物收納整理清潔遊戲 ↓1
+3. DynoRacer: Racing & Car Tuning →
+4. 怪物必須死 →
+5. 最強領主 ↑1
+6. 鬥陣派出所：警警有條 新入榜
+7. 砍價大偵探：放大鏡找茬腦筋急轉彎 →
+8. 白銀之城 ↓3
+9. 塔塔冒險隊 ↓1
+10. Yarn Sort Craze! ↓1
+11. 三國志·戰棋版 ↑14
+12. Badminton 27: 羽球遊戲 新入榜
+13. Tidy Room! ↓2
+14. 天外星原：魔女覺醒 ↑1
+15. Block Out! - Color Sort Puzzle ↓1
+16. 瘋狂水世界 ↓4
+17. Tricky Puzzle 2: 腦力測驗 ↓4
+18. 食光旅行 ↓2
+19. Meowdoku! ↓1
+20. 凹嗚殺:狼人在身邊 ↓1
+
+【iOS畅销榜 TOP20】
+1. 星城 - 老虎機、捕魚機、百家樂、推幣機 ↑1
+2. 《英雄聯盟：激鬥峽谷》 ↑33
+3. 神魔之塔 ↓2
+4. PUBG MOBILE：絕地求生M ↑8
+5. 《LINE Rangers》×動畫「我的英雄學院」合作活動 →
+6. 寒霜啟示錄 ↑1
+7. 貓咪大戰爭 ↑87
+8. 原神 ↓5
+9. 楓之谷：放置冒險記 ↓5
+10. 麻將明星3缺1 ↓1
+11. 塔塔冒險隊 ↓5
+12. 緋聞港口：合併&故事 ↓1
+13. 嚦咕麻將-戰神賽特、月兔、雷神之錘、麻將、魚機、老虎機 ↑2
+14. Kingshot ↓4
+15. 豪神娛樂城 ↑1
+16. 金好運-老虎機、捕魚機、戰神賽特、吉宗、麻將、柏青哥娛樂首選 ↑4
+17. 包你發－王識賢推薦休閒娛樂城－老虎機、捕魚機、麻將、刮刮樂 ↓4
+18. 瘋狂水世界 ↓1
+19. 糖果傳奇 ↑2
+20. RO仙境傳説：世界之旅 ↓12
+
+【Google免费榜 TOP20】
+1. Tidy Room! →
+2. Roblox →
+3. Sort Streak: Color Puzzle →
+4. Meowdoku: Brain Puzzle Games →
+5. Chess - Play and Learn Online →
+6. Payback 3 ↑1
+7. Vita Mahjong ↑5
+8. Hexa Word - Relaxing Puzzle ↓2
+9. Shoot & Hide ↑1
+10. Block Blast Lite ↓1
+11. Mahjong Blast ↓3
+12. Light Wars AR: Laser Tag Party ↑72
+13. Block Out! - Color Sort Puzzle ↑10
+14. Royal Smash! - Physics Puzzle ↑4
+15. Helicopter Escape 3D ↑2
+16. Sled Surfers ↓3
+17. Block Blast! ↓2
+18. Tiny Ride ↓2
+19. Paper.io 2 →
+20. Gossip Harbor: Merge & Story ↓6
+
+【Google畅销榜 TOP20】
+1. MONOPOLY GO! →
+2. Roblox →
+3. Royal Match →
+4. Gossip Harbor: Merge & Story →
+5. Candy Crush Saga →
+6. Township →
+7. Coin Master →
+8. Royal Kingdom →
+9. Kingshot →
+10. Whiteout Survival →
+11. Total Battle: Strategy Games ↑2
+12. Evony: The King's Return ↓1
+13. Last War:Survival Game ↑2
+14. Disney Solitaire ↓2
+15. Toon Blast ↑1
+16. Pokémon GO ↓2
+17. Last Z: Survival Shooter →
+18. RAID: Shadow Legends ↑1
+19. Dice Dreams™️ ↓1
+20. Gardenscapes →
+
+
+========== 重点产品趋势图 ==========
+暂无足够历史数据生成趋势图。
