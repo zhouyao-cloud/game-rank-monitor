@@ -8,6 +8,7 @@ import pandas as pd
 import matplotlib.pyplot as plt
 
 from datetime import datetime, timedelta
+from urllib.parse import urlsplit
 from bs4 import BeautifulSoup
 
 from config import (
@@ -41,6 +42,11 @@ KEY_CHARTS = {
     ("ios", "top-grossing"),
     ("android", "grossing"),
 }
+
+# These rows have both a verified storefront and a verified games chart type.
+# Older Taiwan Android rows have no such evidence and remain on disk only for audit.
+ANDROID_CHART_VERIFICATION = "appbrain-tw-games-v1"
+ANDROID_UNAVAILABLE = "台湾 Google Play 榜单数据不可用（未取得地区及榜单类型经核验的数据）。"
 
 SUMMARY_ALERT_LIMIT = 5
 ALERT_DISPLAY_LIMIT = 30
@@ -169,77 +175,108 @@ def fetch_ios_chart(region, chart_type, limit=200):
         return []
 
 
-def fetch_android_chart(region, chart_type, limit=100):
-    chart_map = {
-        "free": f"https://www.appbrain.com/stats/google-play-rankings/top_free/game/{region}",
-        "grossing": f"https://www.appbrain.com/stats/google-play-rankings/top_grossing/game/{region}",
-    }
+def verified_android_chart_table(soup, region, chart_type):
+    # The /tw request path, 200 status and row count do NOT establish the market.
+    chart_labels = {"free": "Free", "grossing": "Grossing"}
+    chart_label = chart_labels.get(chart_type)
+    if region != "tw" or not chart_label:
+        return None
 
-    url = chart_map.get(chart_type)
-    if not url:
+    headings = [
+        " ".join(h.stripped_strings) for h in soup.select("h1")
+        if h.get_text(" ", strip=True).casefold().startswith("google play ranking:")
+    ]
+    expected = rf"Google Play Ranking:\s*The Top {chart_label} Games in Taiwan"
+    if len(headings) != 1 or not re.fullmatch(expected, headings[0], re.IGNORECASE):
+        return None
+
+    tables = []
+    for table in soup.select("table"):
+        headers = {
+            " ".join(h.stripped_strings).casefold() for h in table.select("th")
+        }
+        if {"rank", "app"} <= headers:
+            tables.append(table)
+    return tables[0] if len(tables) == 1 else None
+
+
+def fetch_android_chart(region, chart_type, limit=100):
+    chart_map = {"free": "top_free", "grossing": "top_grossing"}
+    chart_path = chart_map.get(chart_type)
+    if not chart_path:
         return []
+
+    url = f"https://www.appbrain.com/stats/google-play-rankings/{chart_path}/game/{region}"
 
     try:
         headers = {
             "User-Agent": "Mozilla/5.0",
             "Accept-Language": "zh-TW,zh;q=0.9,en;q=0.8",
         }
-
         resp = requests.get(url, headers=headers, timeout=30)
         resp.raise_for_status()
 
         soup = BeautifulSoup(resp.text, "lxml")
+        table = verified_android_chart_table(soup, region, chart_type)
+        if table is None:
+            print(f"[WARN] Android {region} {chart_type}: market or chart not verified")
+            return []
+
         rows = []
-        seen = set()
-        containers = soup.select("table, ol, ul, div")
-        ranked_containers = [
-            container for container in containers
-            if len(container.select("a[href^='/app/']")) >= min(limit, 20)
-        ]
-        search_roots = ranked_containers or [soup]
+        seen_apps = set()
+        seen_ranks = set()
+        for tr in table.select("tr"):
+            cells = tr.find_all("td", recursive=False)
+            if not cells:
+                continue
 
-        for root in search_roots:
-            for link in root.select("a[href^='/app/']"):
-                href = link.get("href", "")
-                text = link.get_text(strip=True)
+            rank_text = cells[0].get_text(strip=True)
+            if not re.fullmatch(r"[0-9]+", rank_text):
+                continue
+            rank = int(rank_text)
+            if not 1 <= rank <= limit:
+                continue
 
-                if not text or text.startswith("View "):
-                    continue
+            link = next(
+                (a for a in tr.select("a[href^='/app/']") if a.get_text(strip=True)),
+                None,
+            )
+            if link is None:
+                continue
+            href = link["href"]
+            text = link.get_text(strip=True)
+            package_name = urlsplit(href).path.rstrip("/").rsplit("/", 1)[-1]
+            if not text or text.startswith("View "):
+                continue
+            if not re.fullmatch(r"[A-Za-z][A-Za-z0-9_]*(\.[A-Za-z0-9_]+)+", package_name):
+                continue
+            if not is_android_game_candidate(text, package_name):
+                continue
+            if package_name in seen_apps or rank in seen_ranks:
+                continue
 
-                package_name = href.split("?")[0].rstrip("/").split("/")[-1].strip()
+            seen_apps.add(package_name)
+            seen_ranks.add(rank)
+            rows.append({
+                "date": TODAY,
+                "platform": "android",
+                "region": region,
+                "region_name": REGIONS[region],
+                "chart_type": chart_type,
+                "rank": rank,
+                "app_name": text,
+                "app_id": package_name,
+                "developer": "",
+                "url": "https://www.appbrain.com" + href,
+                "android_chart_verification": ANDROID_CHART_VERIFICATION,
+            })
 
-                if not re.match(r"^[A-Za-z][A-Za-z0-9_]*(\.[A-Za-z0-9_]+)+$", package_name):
-                    continue
-
-                if not is_android_game_candidate(text, package_name):
-                    continue
-
-                if package_name in seen:
-                    continue
-
-                seen.add(package_name)
-
-                rows.append({
-                    "date": TODAY,
-                    "platform": "android",
-                    "region": region,
-                    "region_name": REGIONS.get(region, region),
-                    "chart_type": chart_type,
-                    "rank": len(rows) + 1,
-                    "app_name": text,
-                    "app_id": package_name,
-                    "developer": "",
-                    "url": "https://www.appbrain.com" + href,
-                })
-
-                if len(rows) >= limit:
-                    break
-
-            if len(rows) >= limit:
-                break
-
-        print(f"[OK] Android {region} {chart_type}: {len(rows)}")
-        return rows
+        # A parser that misses the first rank hasn't recovered a usable chart.
+        if 1 not in seen_ranks:
+            print(f"[WARN] Android {region} {chart_type}: no usable ranked table")
+            return []
+        print(f"[OK] Android {region} {chart_type}: {len(rows)} verified rows")
+        return sorted(rows, key=lambda row: row["rank"])
 
     except Exception as e:
         print(f"[ERROR] Android {region} {chart_type}: {e}")
@@ -287,21 +324,40 @@ def clean_rank_rows(df):
     return cleaned
 
 
+def unverified_taiwan_android_mask(df):
+    taiwan_android = df["platform"].eq("android") & df["region"].eq("tw")
+    if "android_chart_verification" not in df:
+        return taiwan_android
+    return taiwan_android & ~df["android_chart_verification"].eq(
+        ANDROID_CHART_VERIFICATION
+    ).fillna(False)
+
+
+def usable_rank_data(df):
+    if df.empty:
+        return df
+    return df[~unverified_taiwan_android_mask(df)]
+
+
 def save_rows(rows):
     if not rows:
         print("[WARN] 无数据可保存")
         return
 
-    df = clean_rank_rows(pd.DataFrame(rows))
+    df = clean_rank_rows(usable_rank_data(pd.DataFrame(rows)))
+    if df.empty:
+        return
 
     if os.path.exists(HISTORY_FILE):
         old = pd.read_csv(HISTORY_FILE)
-        new_df = pd.concat([old, df], ignore_index=True)
+        # Keep legacy rows for audit, including on a rerun of the same date.
+        quarantined = old if old.empty else old[unverified_taiwan_android_mask(old)]
+        new_df = pd.concat([usable_rank_data(old), df], ignore_index=True)
         new_df = new_df.drop_duplicates(
             subset=["date", "platform", "region", "chart_type", "app_id"],
             keep="last"
         )
-        new_df = clean_rank_rows(new_df)
+        new_df = pd.concat([quarantined, clean_rank_rows(new_df)], ignore_index=True)
     else:
         new_df = df
 
@@ -894,6 +950,21 @@ def format_change(today_rank, previous_rank):
     return "→"
 
 
+def is_taiwan_android_baseline(history, row):
+    if row["platform"] != "android" or row["region"] != "tw":
+        return False
+    return history.empty or not (
+        history["platform"].eq("android") & history["region"].eq("tw")
+        & history["chart_type"].eq(row["chart_type"]) & history["date"].lt(TODAY)
+    ).any()
+
+
+def format_row_change(history, row, previous_rank):
+    if is_taiwan_android_baseline(history, row):
+        return "建立基准"
+    return format_change(int(row["rank"]), previous_rank)
+
+
 def change_value(today_rank, previous_rank):
     if previous_rank is None:
         return None
@@ -1074,6 +1145,8 @@ def collect_alerts(today_df, history):
     alerts = []
 
     for _, row in today_df.iterrows():
+        if is_taiwan_android_baseline(history, row):
+            continue
         rank = int(row["rank"])
         previous_rank = get_previous_rank(
             history,
@@ -1220,7 +1293,7 @@ def build_business_summary(lines, today_df, history, pre_registration_df, pre_re
                 row["chart_type"],
                 row["app_id"]
             )
-            change = format_change(int(row["rank"]), previous_rank)
+            change = format_row_change(history, row, previous_rank)
             trend_note = format_trend_note(history, row)
             chart_name = get_chart_name(row["platform"], row["chart_type"])
             suffix = f"，{trend_note}" if trend_note else ""
@@ -1264,7 +1337,10 @@ def build_top_section(lines, today_df, history):
                 lines.append(f"\n【{chart_name} TOP{TOP_N}】")
 
                 if sub.empty:
-                    lines.append("暂无数据")
+                    lines.append(
+                        "地区或榜单类型未核验，暂无数据"
+                        if platform == "android" and region == "tw" else "暂无数据"
+                    )
                     continue
 
                 for _, row in sub.head(TOP_N).iterrows():
@@ -1275,7 +1351,7 @@ def build_top_section(lines, today_df, history):
                         row["chart_type"],
                         row["app_id"]
                     )
-                    change = format_change(int(row["rank"]), previous_rank)
+                    change = format_row_change(history, row, previous_rank)
                     lines.append(f"{int(row['rank'])}. {row['app_name']} {change}")
 
         lines.append("")
@@ -1303,7 +1379,7 @@ def build_watch_section(lines, today_df, history):
                 row["chart_type"],
                 row["app_id"]
             )
-            change = format_change(int(row["rank"]), previous_rank)
+            change = format_row_change(history, row, previous_rank)
 
             platform_name = "iOS" if row["platform"] == "ios" else "Google"
             chart_name = get_chart_name(row["platform"], row["chart_type"])
@@ -1459,7 +1535,8 @@ def generate_trend_charts(history):
                         (region_history["chart_type"] == chart_type)
                     ].copy()
 
-                    if sub.empty:
+                    if sub.empty or (platform == "android" and region == "tw"
+                                     and sub["date"].nunique() < 2):
                         continue
 
                     sub = sub.sort_values("date")
@@ -1543,15 +1620,31 @@ def send_feishu_text(text):
 
 
 def build_report(today_rows, pre_registration_rows):
-    history = load_history()
+    history = usable_rank_data(load_history())
     pre_registration_history = load_pre_registration_history()
-    today_df = pd.DataFrame(today_rows)
+    today_df = usable_rank_data(pd.DataFrame(today_rows))
     pre_registration_df = pd.DataFrame(pre_registration_rows)
+
+    available_tw_android = set() if today_df.empty else set(
+        today_df.loc[
+            today_df["platform"].eq("android") & today_df["region"].eq("tw"),
+            "chart_type",
+        ]
+    )
+    if not history.empty:
+        # Do not show even a verified but stale Android chart on an unavailable day.
+        history = history[~(
+            history["platform"].eq("android") & history["region"].eq("tw")
+            & ~history["chart_type"].isin(available_tw_android)
+        )]
 
     lines = []
     lines.append("【台湾手游榜单监控日报 V2.7】")
     lines.append(f"日期：{TODAY}")
     lines.append("")
+    if "tw" in REGIONS and not available_tw_android:
+        lines.append(ANDROID_UNAVAILABLE)
+        lines.append("")
 
     if today_df.empty and pre_registration_df.empty:
         lines.append("今日未抓取到榜单和预注册数据，请检查 GitHub Actions 日志。")
